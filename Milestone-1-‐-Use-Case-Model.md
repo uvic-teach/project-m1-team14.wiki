@@ -32,23 +32,15 @@ This page outlines the use cases of the given scenario.
 |Actors|Patient, GP|
 |Steps|1. Mister ED determines that the symptoms should be assessed by a doctor, but are not severe enough to send the patient to the ED<br/>2. Mister ED instructs patients to go to a GP|  
 
-Use Case: Talk to a nurse  
-Description: Based on the patient’s symptoms, the system recommends the patient contact the nurse/clinician hotline over the phone or Internet.  
-Assumption: Mister ED is responsive and bug-free, patient has internet access  
-Actors: Patient, nurse  
-Steps:  
-Mister ED determines the patient should contact a nurse to discuss the issue  
-Mister ED provides a phone number and website to visit  
-Patient calls the hotline OR  
-Patient visits the website  
+|Use Case|Talk to a nurse|
+|Description|Based on the patient’s symptoms, the system recommends the patient contact the nurse/clinician hotline over the phone or Internet.|
+|Assumption|Mister ED is responsive and bug-free, patient has internet access|
+|Actors|Patient, nurse|
+|Steps|1. Mister ED determines the patient should contact a nurse to discuss the issue<br/>2. Mister ED provides a phone number and website to visit <br/>3.1 Patient calls the hotline OR<br/>3.2 Patient visits the website|
 
-Use Case: Login to Mister ED
-Description: Based on credentials entered by patient, the patient is logged into their account
-Assumption: Patient is already registered with Mister ED
-Actors: Patient
-Steps:
-User access the Mister ED webpage
-Patient enters correct their password and username
-Mister ED queries user database to verify credentials
-Login successful message shown, patient brought to Mister ED home page
+|Use Case|Login to Mister ED|
+|Description|Based on credentials entered by patient, the patient is logged into their account|
+|Assumption|Patient is already registered with Mister ED|
+|Actors|Patient|
+|Steps|1. User access the Mister ED webpage<br/>2. Patient enters correct their password and username<br/>3. Mister ED queries user database to verify credentials<br/>4. Login successful message shown, patient brought to Mister ED home page|
 
