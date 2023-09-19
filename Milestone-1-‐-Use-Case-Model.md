@@ -14,7 +14,7 @@ This page outlines the use cases of the given scenario.
 |Description|Based on the patient’s symptoms they will be sent to the ER for immediate medical attention|
 |Assumption|Mister ED is responsive and bug-free, patient has internet access|
 |Actors|Patient, ER|
-|Steps|1. Mister ED determines symptoms to be severe enough for immediate medical treatment<br/>2. Mister ED instructs patient to go to the ER<br/>3. Patient requests availability statistics for nearby ERs<br/>4. Patient selects an ER that they are going to attend<br/>5. Mister ED updates availability statistics (reduces capacity at the selected ER)  
+|Steps|1. Mister ED determines symptoms to be severe enough for immediate medical treatment<br/>2. Mister ED instructs patient to go to the ER<br/>3. Patient requests availability statistics for nearby ERs<br/>4. Patient selects an ER that they are going to attend<br/>5. Mister ED updates availability statistics (reduces capacity at the selected ER)|
 
 Use Case: Recommend user over-the-counter drug
 Description: Based on the online triage and reported symptoms, the system recommends the patient take an over-the-counter drug.
