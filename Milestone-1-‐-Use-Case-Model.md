@@ -11,6 +11,7 @@ This page outlines the use cases of the given scenario.
 |Issues|Is Mister ED certified enough to handle edge cases or avoid any misdiagnosis?|
 
 |Use Case|Send to ER (for immediate medical attention)|
+|-|-|
 |Description|Based on the patient’s symptoms they will be sent to the ER for immediate medical attention|
 |Assumption|Mister ED is responsive and bug-free, patient has internet access|
 |Actors|Patient, ER|
