@@ -39,3 +39,21 @@ Mister ED determines symptoms based on patient online triage and determines over
 Mister ED instructs patient to purchase over-the-counter drug and provides possible dosage instructions
 Mister ED updates patient online triage information accordingly
 Variations: #2 Patient has an option to see all possible brands / versions of suitable over-the-counter drugs
+
+Use Case: Send to a GP  
+Description: Based on the symptoms provided, the system recommends the patient go to a GP for medical attention  
+Assumption: Mister ED is responsive and bug-free, patient has internet access  
+Actors: Patient, GP  
+Steps:  
+Mister ED determines that the symptoms should be assessed by a doctor, but are not severe enough to send the patient to the ED  
+Mister ED instructs patients to go to a GP  
+
+Use Case: Talk to a nurse  
+Description: Based on the patient’s symptoms, the system recommends the patient contact the nurse/clinician hotline over the phone or Internet.  
+Assumption: Mister ED is responsive and bug-free, patient has internet access  
+Actors: Patient, nurse  
+Steps:  
+Mister ED determines the patient should contact a nurse to discuss the issue  
+Mister ED provides a phone number and website to visit  
+Patient calls the hotline OR  
+Patient visits the website  
