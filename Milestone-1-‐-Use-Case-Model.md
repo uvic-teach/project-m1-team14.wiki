@@ -17,3 +17,14 @@ Steps : 1. Register patient for the virtual triage
 Variations : #2. Patient could be given a set of options to pick from if they resemble their condition
 Non functional : Responsiveness : Mister ED should have a quick response time to diagnose (<2 mins) 
 Issues : is Mister ED certified enough to handle edge cases or avoid any misdiagnosis?
+
+Use Case: Send to ER (for immediate medical attention)
+Description: Based on the patient’s symptoms they will be sent to the ER for immediate medical attention
+Assumption: Mister ED is responsive and bug-free, patient has internet access
+Actors: Patient, ER
+Steps:
+Mister ED determines symptoms to be severe enough for immediate medical treatment
+Mister ED instructs patient to go to the ER
+Patient requests availability statistics for nearby ERs
+Patient selects an ER that they are going to attend
+Mister ED updates availability statistics (reduces capacity at the selected ER)
