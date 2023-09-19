@@ -29,3 +29,13 @@ Mister ED instructs patient to go to the ER
 Patient requests availability statistics for nearby ERs  
 Patient selects an ER that they are going to attend  
 Mister ED updates availability statistics (reduces capacity at the selected ER)  
+
+Use Case: Recommend user over-the-counter drug
+Description: Based on the online triage and reported symptoms, the system recommends the patient take an over-the-counter drug.
+Assumption: Mister ED is responsive and bug free, patient has internet access
+Actors: Patient, Pharmacy / Drug Store
+Steps:
+Mister ED determines symptoms based on patient online triage and determines over-the-counter drug as a resolution
+Mister ED instructs patient to purchase over-the-counter drug and provides possible dosage instructions
+Mister ED updates patient online triage information accordingly
+Variations: #2 Patient has an option to see all possible brands / versions of suitable over-the-counter drugs
