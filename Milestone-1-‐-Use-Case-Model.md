@@ -57,3 +57,14 @@ Mister ED determines the patient should contact a nurse to discuss the issue
 Mister ED provides a phone number and website to visit  
 Patient calls the hotline OR  
 Patient visits the website  
+
+Use Case: Login to Mister ED
+Description: Based on credentials entered by patient, the patient is logged into their account
+Assumption: Patient is already registered with Mister ED
+Actors: Patient
+Steps:
+User access the Mister ED webpage
+Patient enters correct their password and username
+Mister ED queries user database to verify credentials
+Login successful message shown, patient brought to Mister ED home page
+
