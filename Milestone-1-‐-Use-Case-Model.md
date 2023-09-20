@@ -1,3 +1,10 @@
+Description of the system:
+
+Today, Emergency departments(ED) are often crowded due to high demand and lack of resources. Mister ED is a cutting edge electronic health record (EHR) system that helps to tackle this problem by providing informed guidance to patients. ED Mister doles out a preliminary diagnosis to users, including the patients, and guides them to the most appropriate course of action, based on the information fed to it by the user. 
+
+It helps in decision making by helping users or patients discern whether a visit to the emergency department is vital or if an alternative course of action should be taken. Mister ED might recommend escalation to an ED (depending on appointment availability in your area), or prescribe over-the-counter drugs, or might recommend a visit to a regular primary care clinic (BP) for non-urgent matters. 
+If ED Mister is uncertain, it will ask you to get triaged in person.  
+
 This page outlines the use cases of the given scenario.
 
 |Use Case|Undergoing a virtual triage|
