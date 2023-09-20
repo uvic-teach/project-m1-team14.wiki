@@ -6,11 +6,13 @@ It helps in decision making by helping users or patients discern whether a visit
 If Mister ED is uncertain, it will ask you to get triaged in person. 
 
 Use Case Diagram:
- [[/images/usecasediagram.png]]
+
+ ![use case diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/usecasediagram.png)
 
 This page outlines the use cases of the given scenario.
 
 |Use Case|Undergoing a virtual triage|
+
 |-|-|
 |Description|The patient will be registered and undergo a virtual triage on Mister ED to determine if they must go to the ER or go through another course of action|
 |Assumptions|Mister ED is responsive and bug free, patient has internet access|
