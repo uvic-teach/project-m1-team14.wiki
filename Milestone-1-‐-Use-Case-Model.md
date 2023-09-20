@@ -6,7 +6,7 @@ It helps in decision making by helping users or patients discern whether a visit
 If Mister ED is uncertain, it will ask you to get triaged in person. 
 
 Use Case Diagram:
- [[/milestone1/usecasediagram.png]]
+ [[/images/usecasediagram.png]]
 
 This page outlines the use cases of the given scenario.
 
