@@ -15,7 +15,6 @@ Use Case Diagram:
 This page outlines the use cases of the given scenario.
 
 |Use Case|Undergoing a virtual triage|
-
 |-|-|
 |Description|The patient will be registered and undergo a virtual triage on Mister ED to determine if they must go to the ER or go through another course of action|
 |Assumptions|Mister ED is responsive and bug free, patient has internet access|
