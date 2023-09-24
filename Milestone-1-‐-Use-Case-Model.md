@@ -1,12 +1,12 @@
 Description of the system:
 
-Emergency departments(ED) frequently suffer from overcrowding due to a mix of high demand and lack of sufficient resources. Budget cuts in the health care sector aggravate this issue. This problem could be addressed if the demand could be managed by admitting only people who truly require the ED services, therefore cutting down on the wait time. 
+Emergency departments (ED) frequently suffer from overcrowding due to a mix of high demand and lack of sufficient resources. Budget cuts in the health care sector have also contributed to this issue. This problem could be addressed if the demand was managed by only admitting people who truly require the ED services, therefore cutting down on the wait time. 
 
 Mister ED is a cutting edge electronic health record (EHR) triage system that helps to tackle this problem by providing informed guidance to patients. Mister ED doles out a preliminary diagnosis to users, including the patients, and guides them to the most appropriate course of action, based on the information fed to it by the user. Mister ED runs on the internet, and does not have an offline mode yet.
 
-The patient begins by registering themselves in the records or logging into an existing account. Once the credentials match with the database records, the user is prompted with the home screen, where they can start entering their symptoms. Mister ED helps in decision making by helping users or patients discern whether a visit to the emergency department is vital or if an alternative course of action should be taken. Mister ED might recommend escalation to an ED (depending on appointment availability in your area), or prescribe over-the-counter drugs along with the appropriate dosage, or might recommend a visit to a regular primary care clinic (BP) for non-urgent matters. Based on the symptoms, Mister ED can also recommend you the contact the nearest clinic around you for more specialized advice. It provides them the details such as the clinic's contact hotline and website for more info.
+The patient begins by registering themselves in the records or logging into an existing account. Once the credentials match with the database records, the user is prompted with the home screen, where they can start entering their symptoms. Mister ED helps in decision making by helping users or patients discern whether a visit to the emergency department is vital or if an alternative course of action should be taken. Mister ED might recommend an escalation to an ED (depending on appointment availability in your area), prescribe over-the-counter medication along with the appropriate dosage or recommend a visit to a regular primary care clinic (BP) for non-urgent matters. Based on the symptoms, Mister ED can also recommend you the contact the nearest clinic around you for more specialized advice. It provides users the details such as the clinic's contact hotline and website for more information.
 
-If Mister ED is uncertain, it will ask the user to get triaged in person. The user needs to attend in person to get triaged in person, but can return home until it is time for their actual appointment. 
+If Mister ED is uncertain, it will ask the user to be triaged in person. The user needs to attend in person to get triaged in person, but can return home until it is time for their actual appointment. 
 
 Use Case Diagram:
 
@@ -27,9 +27,17 @@ This page outlines the use cases of the given scenario.
 |Use Case|Send to ER (for immediate medical attention)|
 |-|-|
 |Description|Based on the patient’s symptoms they will be sent to the ER for immediate medical attention|
-|Assumption|Mister ED is responsive and bug-free, patient has internet access|
+|Assumption|Mister ED is responsive and bug-free, patient has internet access, Mister ED has diagnosed the patient's conditions require them to go to the ER|
 |Actors|Patient, ER|
 |Steps|1. Mister ED determines symptoms to be severe enough for immediate medical treatment<br/>2. Mister ED instructs patient to go to the ER<br/>3. Patient requests availability statistics for nearby ERs<br/>4. Patient selects an ER that they are going to attend<br/>5. Mister ED updates availability statistics (reduces capacity at the selected ER)|
+
+|Use Case Extension|Send to ER for in-person triage extends Send to ER (for immediate medical attention)|
+|-|-|
+|Description|Based on the patient’s symptoms Mister ED is unable to determine an accurate diagnosis and patient needs to be triaged in person.|
+|Assumption|Mister ED failed to diagnosed the patient's conditions properly|
+|Actors|Patient, ER|
+|Steps| #1 If Mister ED is unable accurately diagnosis the patient then Mister ED informs patient they will need to visit ER for further triage|
+|Issues| What is the lower bound of confidence in Mister ED's diagnosis such that the patient needs to be sent to the ER to be triaged?
 
 |Use Case|Recommend user over-the-counter drug|
 |-|-|
