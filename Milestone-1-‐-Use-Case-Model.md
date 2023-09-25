@@ -68,5 +68,11 @@ This page outlines the use cases of the given scenario.
 |Description|Based on credentials entered by patient, the patient is logged into their account|
 |Assumption|Mister ED is responsive and bug-free, patient has internet access, Patient is already registered with Mister ED|
 |Actors|Patient|
-|Steps|1. User access the Mister ED webpage<br/>2. Patient enters correct their password and username<br/>3. Mister ED queries user database to verify credentials<br/>4. Login successful message shown, patient brought to Mister ED home page|
+|Steps|1. User access the Mister ED webpage<br/>2. Patient correctly enters their password and username<br/>3. Mister ED queries user database to verify credentials<br/>4. Login successful message shown, patient brought to Mister ED home page|
 
+|Use Case|Report symptoms|
+|-|-|
+|Description|After logging in, the user enters their symptoms on Mister ED using the digital interface.|
+|Assumption|Mister ED is responsive and bug free, patient has internet access|
+|Actors|Patient|
+|Steps|1. The patient selects a symptom from a list of symptoms in Mister ED's database<br/>2. The symptom is added to the patient's assessment profile<br/>3. Repeat steps 1 and 2 until all symptoms are added<br/>4. The patient clicks "Done" to complete reporting symptoms|
