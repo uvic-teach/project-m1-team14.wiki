@@ -89,5 +89,5 @@ This page outlines the use cases of the given scenario.
 |-|-|
 |Description|After discerning a need for in person visit to the ED, Mister ED will check the availability status of the ED's in the vicinity.|
 |Assumption|Mister ED is responsive and bug free, patient has internet access, patient has location services turned on their device|
-|Actors|Patient|
-|Steps|1. ED Mister uses patient's device's GPS service to determine their current location. <br/> 2. ED Mister runs a search for nearby ED locations based on the patient's location. <br/> 3. ED Mister compiles that list in ascending order by default and presents it to the patient. <br/>3. The patient selects an ED location depending on their preferences. <br/> 4. ED mister procures the availability of that ED, including the wait time. <br/> 5. ED mister displays this information, well formatted, to the patient.<br/>|
+|Actors| Mister ED, Patient|
+|Steps|1. Mister ED uses patient's device's GPS service to determine their current location. <br/> 2. Mister ED runs a search for nearby ED locations based on the patient's location. <br/> 3. Mister ED compiles that list in ascending order by default and presents it to the patient. <br/>3. The patient selects an ED location depending on their preferences. <br/> 4. Mister ED procures the availability of that ED, including the wait time. <br/> 5. ED mister displays this information, well formatted, to the patient.<br/>|
