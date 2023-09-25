@@ -83,3 +83,11 @@ This page outlines the use cases of the given scenario.
 |Assumption|Mister ED is responsive and bug free, patient has internet access, patient has reported symptoms|
 |Actors|Patient|
 |Steps|1. The patient presses "Done" when finished reporting symptoms<br/>2. Mister ED queries a database of common ailments<br/>3. The patient is presented with ailments and likeliness and severity of the ailemnts.<br/>|
+
+
+|Use Case|Check Availability|
+|-|-|
+|Description|After discerning a need for in person visit to the ED, Mister ED will check the availability status of the ED's in the vicinity.|
+|Assumption|Mister ED is responsive and bug free, patient has internet access, patient has location services turned on their device|
+|Actors|Patient|
+|Steps|1. ED Mister uses patient's device's GPS service to determine their current location. <br/> 2. ED Mister runs a search for nearby ED locations based on the patient's location. <br/> 3. ED Mister compiles that list in ascending order by default and presents it to the patient. <br/>3. The patient selects an ED location depending on their preferences. <br/> 4. ED mister procures the availability of that ED, including the wait time. <br/> 5. ED mister displays this information, well formatted, to the patient.<br/>|
