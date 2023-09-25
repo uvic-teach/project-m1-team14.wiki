@@ -30,6 +30,8 @@ This page outlines the use cases of the given scenario.
 |Assumption|Mister ED is responsive and bug-free, patient has internet access, Mister ED has diagnosed the patient's conditions require them to go to the ER|
 |Actors|Patient, ER|
 |Steps|1. Mister ED determines symptoms to be severe enough for immediate medical treatment<br/>2. Mister ED instructs patient to go to the ER<br/>3. Patient requests availability statistics for nearby ERs<br/>4. Patient selects an ER that they are going to attend<br/>5. Mister ED updates availability statistics (reduces capacity at the selected ER)|
+|Non-functional|Fault tolerance: if a patient needs to be sent to the ER, Mister Ed will not crash before notifying them that they need to seek immediate medical attention|
+|Issues|Does Mister Ed notify patients that they must go to the ER in a way that is not going to make them afraid for their own safety?|
 
 |Use Case Extension|Send to ER for in-person triage extends Send to ER (for immediate medical attention)|
 |-|-|
