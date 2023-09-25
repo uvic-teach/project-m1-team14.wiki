@@ -36,7 +36,7 @@ This page outlines the use cases of the given scenario.
 |Use Case Extension|Send to ER for in-person triage extends Send to ER (for immediate medical attention)|
 |-|-|
 |Description|Based on the patient’s symptoms Mister ED is unable to determine an accurate diagnosis and patient needs to be triaged in person.|
-|Assumption|Mister ED is responsive and bug-free, patient has internet access, Mister ED failed to diagnosed the patient's conditions properly|
+|Assumption|Mister ED is responsive and bug-free, patient has internet access, Mister ED failed to diagnose the patient's conditions properly|
 |Actors|Patient, ER|
 |Steps| 1. If Mister ED is unable accurately diagnosis the patient then Mister ED informs patient they will need to visit ER for further triage|
 |Issues| What is the lower bound of confidence in Mister ED's diagnosis such that the patient needs to be sent to the ER to be triaged?
