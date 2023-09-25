@@ -76,3 +76,10 @@ This page outlines the use cases of the given scenario.
 |Assumption|Mister ED is responsive and bug free, patient has internet access|
 |Actors|Patient|
 |Steps|1. The patient selects a symptom from a list of symptoms in Mister ED's database<br/>2. The symptom is added to the patient's assessment profile<br/>3. Repeat steps 1 and 2 until all symptoms are added<br/>4. The patient clicks "Done" to complete reporting symptoms|
+
+|Use Case|Compare Symptoms with Common Ailments|
+|-|-|
+|Description|After reporting symptoms, Mister ED will present the user with ailments that could be affecting them.|
+|Assumption|Mister ED is responsive and bug free, patient has internet access, patient has reported symptoms|
+|Actors|Patient|
+|Steps|1. The patient presses "Done" when finished reporting symptoms<br/>2. Mister ED queries a database of common ailments<br/>3. The patient is presented with ailments and likeliness and severity of the ailemnts.<br/>|
