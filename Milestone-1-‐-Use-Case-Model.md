@@ -82,12 +82,33 @@ This page outlines the use cases of the given scenario.
 |Description|After reporting symptoms, Mister ED will present the user with ailments that could be affecting them.|
 |Assumption|Mister ED is responsive and bug free, patient has internet access, patient has reported symptoms|
 |Actors|Patient|
-|Steps|1. The patient presses "Done" when finished reporting symptoms<br/>2. Mister ED queries a database of common ailments<br/>3. The patient is presented with ailments and likeliness and severity of the ailemnts.<br/>|
+|Steps|1. The patient presses "Done" when finished reporting symptoms<br/>2. Mister ED queries a database of common ailments<br/>3. The patient is presented with ailments and likeliness and severity of the ailments.<br/>|
+|Non-functional|Usability: Patients of all ages and technological skill levels must be able to determine their most likely ailments easily.|
+|Issues|Is Mister ED capable in dealing with changing symptoms or new ailments? |
 
 
 |Use Case|Check Availability|
 |-|-|
 |Description|After discerning a need for in person visit to the ED, Mister ED will check the availability status of the ED's in the vicinity.|
 |Assumption|Mister ED is responsive and bug free, patient has internet access, patient has location services turned on their device|
-|Actors| Mister ED, Patient|
-|Steps|1. Mister ED uses patient's device's GPS service to determine their current location. <br/> 2. Mister ED runs a search for nearby ED locations based on the patient's location. <br/> 3. Mister ED compiles that list in ascending order by default and presents it to the patient. <br/>3. The patient selects an ED location depending on their preferences. <br/> 4. Mister ED procures the availability of that ED, including the wait time. <br/> 5. ED mister displays this information, well formatted, to the patient.<br/>|
+|Actors| ER, Patient|
+|Steps|1. Mister ED uses patient's device's GPS service to determine their current location. <br/> 2. Mister ED runs a search for nearby ED locations based on the patient's location. <br/> 3. Mister ED compiles that list in ascending order by default and presents it to the patient. <br/>4. The patient selects an ED location depending on their preferences. <br/> 5. Mister ED procures the availability of that ED, including the wait time. <br/> 6. ED mister displays this information, well formatted, to the patient.<br/>|
+
+|Use Case|Send Notification|
+|-|-|
+|Description|A patient who needs an in-person visit to the ER can stay at home until prompted by a notification 30 minutes before their appointment.|
+|Assumption|Mister ED is responsive and bug free, patient has internet access, patient needs an in-person visit to ER, ER is busy|
+|Actors| ER, Patient|
+|Steps|1. After patient has been declared in need of in-person visit and chooses their location the patient is added to a queue. <br/> 2. Based on Mister ED and the ER's calculated wait times the patient is given their appointment time. <br/> 3. The patient is prompted 30 minutes before their appointment as a reminder to arrive on time. <br/>4. The patient selects an ER location depending on their preferences. <br/> 5. The patient arrives at their appointment. <br/>|
+|Variations| 2. In case of emergency patient could be prompted to call 911 or get to ER as soon as possible. <br/>3. Patients could set notification times base don their appointments or average travel time. <br/>|
+|Non-functional|Scalability: Mister ED must be able to send notifications to thousands of devices at the same time.|
+|Issues|Is Mister ED able to calculate wait times in an ever-changing environment like an ER?|
+
+|Use Case|Recommend Further Action|
+|-|-|
+|Description|The patient has completed the virtual and now must be given the correct treatment.|
+|Assumption|Mister ED is responsive and bug free, patient has internet access|
+|Actors| Patient|
+|Steps|1. After the patient has completed the virtual triage, Mister ED decides further treatment is necessary. <br/> 2.1. The patient is advised to visit the ER and is prompted to go in now or create an appointment. <br/>2.2. The patient is in need of medication Mister ED connects them to a doctor to write a prescription, which is sent to their pharmacy of choice. <br/> 2.3. The patient is needing to see a GP and is given a list of options and prompted to book an appointment. <br/> 2.4. The patient is recommended to contact the nurse/clinician hotline to advise further treatment. <br/>|
+|Non-functional|Perfomance: Mister ED must have minimum 3 nines of availability.|
+|Issues|Is Mister ED fully capable of recommending the best course of action in every scenario? |
