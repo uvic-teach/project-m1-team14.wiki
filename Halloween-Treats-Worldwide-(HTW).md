@@ -7,3 +7,8 @@
 |Variations|#2. Patient could be given a set of options to pick from if they resemble their condition|
 |Non functional | Responsiveness: Mister ED should have a quick response time to diagnose (<2 mins)|
 |Issues|Is Mister ED certified enough to handle edge cases or avoid any misdiagnosis?|
+
+
+Scenario:
+
+User wants to buy a carved pumpkin. The user then searches an finds the product they want to buy. Then they add the item to cart and click "Checkout". The user is then prompted to enter their payment information in one of following ways, money transfer, credit card or money pal. The user selects their method of payment and enters their payment information. The user click "Next" and is prompted to enter shipping information then enters shipping information. The user clicks "Confirm Order" and the system charges the user and sends the order information to the seller to start the sending process.
