@@ -3,6 +3,6 @@
 |----------------------|------------|-----------------------------------------------------------------|
 | Aman Palod           | V00968304  | Application overview, "Undergoing a virtual triage" usecase, "Check Availability" usecase |
 | Brennan McMicking    | V00939944  | Wrote "Send to ER (for immediate medical attention)" use case, formatted GitHub page |
-| Payne Jones          | V00941757  | Created initial design of use case diagram with team, updated use case diagram and assisted in proofreading use cases and description |
+| Payne Jones          | V00941757  | Created initial design of use case diagram with team, wrote "Compare Symptoms ...", "Send Notification" and "Recommend Further Action" use cases, updated use case diagram and assisted in proofreading use cases and description |
 | Andrew Hu            | V00966409  | Reviewed Application Overview (Made Edits), created three use cases (Rec. OTC drugs, Login, and Extension of send patient to ER). Involved in feedback regarding use case diagram and actively participated in lab time discussion |
 | Kyle Stang           | V00935810  | Wrote "Send to a GP", "Talk to a nurse", and "Report symptoms" use cases. Proofread submission. |
