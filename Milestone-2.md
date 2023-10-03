@@ -63,7 +63,7 @@ This page outlines the use cases of the given scenario.
 ### Component diagram
 
 - **Login/Register**: The service will accept a username and password, check them against the user database, and return a token. Also receives requests from other services and validates the tokens.
-- **Report symptoms & triage**: Accepts a list of symptoms and recommends further action. Validates request tokens with the login microservice.
+- **Report symptoms & triage**: The user input their symptoms through the available check boxes. After validating the input, the interface makes a call to the backend and sends in the symptoms via a post request. Then the backend processes the data and returns the triage result back to the interface which is then revealed to the user. Validates request tokens with the login microservice.
 - **Check availability & send notification**: Checks the availability of care providers and sends notifications to the user. Validates requests with the login microservice.
 
 ### Sequence diagram
