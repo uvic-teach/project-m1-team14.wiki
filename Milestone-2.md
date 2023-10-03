@@ -76,7 +76,7 @@ This page outlines the use cases of the given scenario.
 
 | Microservice | Team members |
 |-|-|
-| Login/Register | Brendan |
+| Login/Register | Brennan |
 | Report symptoms & triage | Andrew, Aman |
 | Check availability & send notification | Kyle, Payne |
 
