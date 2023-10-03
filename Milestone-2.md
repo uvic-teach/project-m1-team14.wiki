@@ -1,4 +1,4 @@
-Description of the system:
+## Description of the system
 
 Emergency departments (ED) frequently suffer from overcrowding due to a mix of high demand and lack of sufficient resources. Budget cuts in the health care sector have also contributed to this issue. This problem could be addressed if the demand was managed by only admitting people who truly require the ED services, therefore cutting down on the wait time. 
 
@@ -8,7 +8,7 @@ The patient begins by registering themselves in the records or logging into an e
 
 If Mister ED is uncertain, it will ask the user to be triaged in person. The user needs to attend in person to get triaged, but can return home until it is time for their actual appointment. 
 
-Use Case Diagram:
+## Use Case Diagram
 
  ![use case diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/usecasediagram.png)
 
@@ -57,3 +57,17 @@ This page outlines the use cases of the given scenario.
 |Steps|1. After the patient has completed the virtual triage, Mister ED decides further treatment is necessary. <br/> 2.1. The patient is advised to visit the ER and is prompted to go in now or create an appointment. <br/>2.2. The patient is in need of medication Mister ED connects them to a doctor to write a prescription, which is sent to their pharmacy of choice. <br/> 2.3. The patient is needing to see a GP and is given a list of options and prompted to book an appointment. <br/> 2.4. The patient is recommended to contact the nurse/clinician hotline to advise further treatment. <br/>|
 |Non-functional|Perfomance: Mister ED must have minimum 3 nines of availability.|
 |Issues|Is Mister ED fully capable of recommending the best course of action in every scenario? |
+
+## Allocation view
+
+| Microservice | Team members |
+|-|-|
+| Login/Register | Brendan |
+| Report symptoms & triage | Andrew, Aman |
+| Check availability & send notification | Kyle, Payne |
+
+## Microservices
+
+- **Login/Register**: The service will accept a username and password, check them against the user database, and return a token. Also receives requests from other services and validates the tokens.
+- **Report symptoms & triage**: Accepts a list of symptoms and recommends further action.
+- **Check availability & send notification**: Checks the availability of care providers and sends notifications to the user.
