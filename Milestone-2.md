@@ -58,7 +58,21 @@ This page outlines the use cases of the given scenario.
 |Non-functional|Perfomance: Mister ED must have minimum 3 nines of availability.|
 |Issues|Is Mister ED fully capable of recommending the best course of action in every scenario? |
 
+## Design
+
+### Component diagram
+
+- **Login/Register**: The service will accept a username and password, check them against the user database, and return a token. Also receives requests from other services and validates the tokens.
+- **Report symptoms & triage**: Accepts a list of symptoms and recommends further action. Validates request tokens with the login microservice.
+- **Check availability & send notification**: Checks the availability of care providers and sends notifications to the user. Validates requests with the login microservice.
+
+### Sequence diagram
+
 ## Allocation view
+
+### Deployment diagram
+
+### Responsibility table
 
 | Microservice | Team members |
 |-|-|
@@ -66,8 +80,6 @@ This page outlines the use cases of the given scenario.
 | Report symptoms & triage | Andrew, Aman |
 | Check availability & send notification | Kyle, Payne |
 
-## Microservices
+## Interface specifications
 
-- **Login/Register**: The service will accept a username and password, check them against the user database, and return a token. Also receives requests from other services and validates the tokens.
-- **Report symptoms & triage**: Accepts a list of symptoms and recommends further action.
-- **Check availability & send notification**: Checks the availability of care providers and sends notifications to the user.
+## Contribution summary
