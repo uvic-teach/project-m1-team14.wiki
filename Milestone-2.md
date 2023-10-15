@@ -63,7 +63,7 @@ This page outlines the use cases of the given scenario.
 ### Component diagram
 
 - **Login/Register**: The service will accept a username and password, check them against the user database, and return a token. Also receives requests from other services and validates the tokens.
-- **Report symptoms & triage**: The user input their symptoms through the available check boxes. After validating the input, the interface makes a call to the backend and sends in the symptoms via a post request. Then the backend processes the data and returns the triage result back to the interface which is then revealed to the user. Validates request tokens with the login microservice.
+- **Report symptoms & triage**: The user input their symptoms through the available check boxes. After validating the input, the interface makes a call to the backend and sends in the symptoms via a POST request. The backend processes the data and returns the triage result back to the interface which is then revealed to the user. Validates request tokens with the login microservice.
 - **Check availability & send notification**: Checks the availability of care providers and sends notifications to the user. Validates requests with the login microservice.
 
 ### Sequence diagram
@@ -88,7 +88,7 @@ The user will enter their user registration information on the register page whi
 The user requests a notification when the ER is able to see them. When soon to be ready the system ER will send the email service a prompt for the request which will be scheduled to send 30 mins before the time. The email service will send the a reminder to the email provided and the user will arrive at the ER.
 
 ***
-**Notification Sequence Diagram**
+**Triage Sequence Diagram**
 
 ![triage sequence diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/triage-seq-diagram.png)
 
