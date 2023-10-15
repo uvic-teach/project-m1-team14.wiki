@@ -97,6 +97,8 @@ The user after logging in / register starts the triage process. The user must fi
 ## Allocation view
 
 ## Deployment diagram
+![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/7425b267-23a7-4f6e-a2d7-b6c425f60bb1)
+
 **Triage Microservice**
 
 For the triaging microservice, we decided to use Python and Flask as our technology stack and deploy the service through Microsoft Azure. Currently, the microservice implements the triage function which takes user input through a POST request and based on the answers returns a response with the diagnosis and additional information. In the example below, using POSTMAN we send a POST request with some dummy data simulates possible user input. The microservice then returns a response with the following diagnosis information.
