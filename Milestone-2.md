@@ -100,6 +100,36 @@ The user after logging in / register starts the triage process. The user must fi
 
 ## Deployment diagram
 
+*Identity Microservice*
+
+For the login and register endpoints, the user is prompted for 
+a username/password pair and the result is sent to the API
+gateway url for validation in the form of a POST request.
+The microservice updates the account and token databases
+accordingly if validation is successful and provides an 
+error message if not. The artifact files register.py and login.py
+contain the code of the system.
+
+![login deployment diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/login-deployemnt-diagram.png)
+![register deployment diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/register-deployment-diagram.png)
+
+For the validate endpoint, other internal services can ask if 
+a given token and username pair is valid using an HTTPS GET
+request. The validate endpoint either returns success or failure
+depending on whether the token-username pair is valid. The
+artifact file validate.py contains the code for the system.
+
+![validate deployment diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/validate-deployment-diagram.png)
+
+The entire system is deployed to Amazon Web Services (AWS) and 
+leverages API Gateway, Lambda, and DynamoDB.
+
+The technology stack is Python running on AWS Lambda 
+deployed using the AWS Cloud Development Kit (CDK). The 
+microservice is fully-implemented with working register, login,
+and validate endpoints. The following three screenshots 
+demonstrate a successful register, login, and verification
+of a user account using the microservice.
 
 
 **Triage Microservice**
