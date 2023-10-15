@@ -131,6 +131,11 @@ and validate endpoints. The following three screenshots
 demonstrate a successful register, login, and verification
 of a user account using the microservice.
 
+![login screenshot](https://github.com/uvic-teach/project-m1-team14/blob/main/images/login_screenshot.PNG)
+
+![register screenshot](https://github.com/uvic-teach/project-m1-team14/blob/main/images/register_screenshot.PNG)
+
+![validate screenshot](https://github.com/uvic-teach/project-m1-team14/blob/main/images/validate_screenshot.PNG)
 
 **Triage Microservice**
 
