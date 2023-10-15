@@ -67,20 +67,30 @@ This page outlines the use cases of the given scenario.
 - **Check availability & send notification**: Checks the availability of care providers and sends notifications to the user. Validates requests with the login microservice.
 
 ### Sequence diagram
+**Login Sequence Diagram**
 
 ![login sequence diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/loginsequencediagram.jpg)
 
 The user enters login data to the page which is then sent to confirm validity by comparison with username and with password hash from the database. If correct the user is granted a token to access all other services. Otherwise they are given an invalid username or password error and prompted to enter again.
 
+***
+**Register Sequence Diagram**
+
 ![register sequence diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/registersequencediagram.jpg)
 
 The user will enter their user registration information on the register page which gets tried to enter into the database. If username already exists or password does not meet required length or complexity parameters they are reject and prompted to register again.
+
+***
+**Notification Sequence Diagram**
 
 ![notif sequence diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/notifsequencediagram.jpg)
 
 The user requests a notification when the ER is able to see them. When soon to be ready the system ER will send the email service a prompt for the request which will be scheduled to send 30 mins before the time. The email service will send the a reminder to the email provided and the user will arrive at the ER.
 
-![notif sequence diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/triage-seq-diagram.png)
+***
+**Notification Sequence Diagram**
+
+![triage sequence diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/triage-seq-diagram.png)
 
 The user after logging in / register starts the triage process. The user must first enter in their symptoms through the client-facing form and submit it. The triaging system then checks to see if all fields have been filled / answers and returns a validation check before the diagnosis can begin. If the validation is complete, the triaging system compares the user input with possible combinations and provides a response with the result (ER, Further Triage, OTC Medicine). If the input is invalid, a message is displayed to the user and missing fields are highlighted.
 
