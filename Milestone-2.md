@@ -99,7 +99,7 @@ The user after logging in / register starts the triage process. The user must fi
 ## Deployment diagram
 ![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/63e06080-924b-40ff-853d-d84d4e70b117)
 
-The application renders a html form on the client side browser which asks a bunch of traige related questions to determine the course of action for the patient. Once the client submits the form, the json data is sent to the flask server in the form of a POST request which then processes the data and returns the result in the form of another http request. 
+The application renders an index.html form on the client side browser which asks a bunch of triage related questions to determine the course of action for the patient. Once the client submits the form, the json data is sent to the flask server in the form of a POST request which then processes the data and returns the result in the form of another http request. 
 The artifact files main.py and requirement.txt (containing information about the configuration files) are the backend of the system which reside on the Flask server node and are deployed to the Microsoft Azure execution environment node. 
 
 
