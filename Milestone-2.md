@@ -80,6 +80,10 @@ The user will enter their user registration information on the register page whi
 
 The user requests a notification when the ER is able to see them. When soon to be ready the system ER will send the email service a prompt for the request which will be scheduled to send 30 mins before the time. The email service will send the a reminder to the email provided and the user will arrive at the ER.
 
+![notif sequence diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/triage-seq-diagram.png)
+
+The user after logging in / register starts the triage process. The user must first enter in their symptoms through the client-facing form and submit it. The triaging system then checks to see if all fields have been filled / answers and returns a validation check before the diagnosis can begin. If the validation is complete, the triaging system compares the user input with possible combinations and provides a response with the result (ER, Further Triage, OTC Medicine). If the input is invalid, a message is displayed to the user and missing fields are highlighted.
+
 ## Allocation view
 
 ### Deployment diagram
