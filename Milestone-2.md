@@ -168,5 +168,3 @@ The microservices is deployed on a personal server hosted by one of our group me
 | Login/Register | Brennan |
 | Report symptoms & triage | Andrew, Aman |
 | Check availability & send notification | Kyle, Payne |
-
-## Contribution summary
