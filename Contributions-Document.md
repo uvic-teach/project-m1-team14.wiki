@@ -11,7 +11,7 @@
 # Milestone \#2 Contribution Sheet
 | Name                 | V#         | Contribution                                                    |
 |----------------------|------------|-----------------------------------------------------------------|
-| Aman Palod           | V00968304  | Triaging Microservice |
+| Aman Palod           | V00968304  | Triaging Microservice, setup of Flask server for triage API, deployment diagram, Component diagram for triage, Interface documentation |
 | Brennan McMicking    | V00939944  | Login / Register Microservice, |
 | Payne Jones          | V00941757  | Notifications Microservice, Component diagram, sequence diagrams for notif and login/register, deployment diagram for notif and inital setup|
 | Andrew Hu            | V00966409  | Triaging Microservice, created Triage Sequence diagram, created triaging questions, deployment of microservice |
