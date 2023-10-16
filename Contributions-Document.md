@@ -13,6 +13,6 @@
 |----------------------|------------|-----------------------------------------------------------------|
 | Aman Palod           | V00968304  | Triaging Microservice |
 | Brennan McMicking    | V00939944  | Login / Register Microservice, |
-| Payne Jones          | V00941757  | Notifications Microservice, |
+| Payne Jones          | V00941757  | Notifications Microservice, Component diagram, sequence diagrams for notif and login/register, deployment diagram for notif and inital setup|
 | Andrew Hu            | V00966409  | Triaging Microservice, created Triage Sequence diagram, created triaging questions, deployment of microservice |
 | Kyle Stang           | V00935810  | Notifications Microservice, |
