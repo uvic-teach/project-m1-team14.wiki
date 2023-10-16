@@ -62,7 +62,7 @@ This page outlines the use cases of the given scenario.
 
 ### Component diagram
 
-![image](https://github.com/uvic-teach/project-m1-team14/blob/main/images/cncdiagram.jpg)
+![component connector diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/cncdiagram.jpg)
 
 - **Login/Register**: The service will accept a username and password, check them against the user database, and return a token. Also receives requests from other services and validates the tokens.
 - **Report symptoms & triage**: The user input their symptoms through the available check boxes. After validating the input, the interface makes a call to the backend and sends in the symptoms via a POST request. The backend processes the data and returns the triage result back to the interface which is then revealed to the user. Validates request tokens with the login microservice.
@@ -150,6 +150,17 @@ For the triaging microservice, we decided to use Python and Flask as our technol
 
 ![triage stub demonstration](https://github.com/uvic-teach/project-m1-team14/blob/main/images/triaging/triage-stub-demo.png)
 
+
+*Email Notification Microservice*
+
+This service is for sending email notifications to inform patients when ER space is available. It has no need for a front end as it gets contacted when a patient is non urgently sent to the ER. Their data is sent to the flask server which then schedules the email for sending with flask mail. Our /register endpoint can be used for a register confirmation email in the future as well. The artifacts of \__main__.py and requirements.txt are used by the docker container on setup with docker compose.
+
+![notification deployment diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/notifdeploymentdiagram.jpg)
+
+The microservices is deployed on a personal server hosted by one of our group members. The example below is of the /register endpoint sending an email to the user.
+
+![notification stub](https://github.com/uvic-teach/project-m1-team14/blob/main/images/omega-star-register.png)
+
 ### Responsibility table
 
 | Microservice | Team members |
@@ -157,7 +168,5 @@ For the triaging microservice, we decided to use Python and Flask as our technol
 | Login/Register | Brennan |
 | Report symptoms & triage | Andrew, Aman |
 | Check availability & send notification | Kyle, Payne |
-
-## Interface specifications
 
 ## Contribution summary
