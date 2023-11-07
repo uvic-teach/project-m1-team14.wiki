@@ -1,6 +1,9 @@
 # Incremental Construction
 
 # Architectural Tactics
+Graceful Degradation
+Exception Handling / Sanity Check / Exception Detection
+Logging / Retry
 
 ## Checklist
 
