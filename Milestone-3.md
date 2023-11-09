@@ -1,9 +1,11 @@
 # Incremental Construction
 
 # Architectural Tactics
-Graceful Degradation
-Exception Handling / Sanity Check / Exception Detection
-Logging / Retry
+Graceful Degradation <br>
+Exception Handling / Sanity Check / Exception Detection <br>
+Logging / Retry : Notification Microservice<br>
+
+This tactic is manifested in our design through our dockerization of our microservice. In this dockerfile we added the ability to restart on failure. This allows for more resilience and availability for our microservice. Our quality attributes will have been met when we can intentionally stop the microservice and it will restart on its own.
 
 ## Checklist
 
@@ -45,6 +47,16 @@ What about bind mechanisms availability?
 
 # State Models
 
+## Notification State Model
+
+The notification stateful behavior shown in the diagram below is the process of the user requesting an email notification. The diagram starts with the request for a notification being received after which we send a request to the login service's validate endpoint to check the user is who they say they are. If we received 200 the user gets sent the notification otherwise, they do not.
+
+![notification state diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/notifstatediagram.png)
+
 # Activity Model
+
+The behavior that we are modeling here is the process of the user logging in / registering, then reporting their symptoms and following the next provided steps. Rather than model just one specific process of reporting symptoms and being send to the ER for instance, we instead decided to model all possible options based on the users symptoms. Our diagrams shows the user trying to login, with incorrect credentials they are sent back and prompted again or registering for the service. Then they can report their symptoms, at the same time the service is finding the wait time at the closest ER in case service is needed there. Then the users is told their next steps and can logout then proceed to follow the instructions.
+
+![activity diagram / swim lane diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/milestone3activitydiagram.png)
 
 # Contribution
