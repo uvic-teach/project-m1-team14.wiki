@@ -67,3 +67,10 @@ The behavior that we are modeling here is the process of the user logging in / r
 ![activity diagram / swim lane diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/milestone3activitydiagram.png)
 
 # Contribution
+| Name                 | V#         | Contribution                                                    |
+|----------------------|------------|-----------------------------------------------------------------|
+| Aman Palod           | V00968304  |  |
+| Brennan McMicking    | V00939944  |  |
+| Payne Jones          | V00941757  | |
+| Andrew Hu            | V00966409  | Implementation of code and testing of Triage MS Sprint #1, implementation & full documentation of two availability tactics and design pattern |
+| Kyle Stang           | V00935810  |  |
