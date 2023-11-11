@@ -62,6 +62,10 @@ Our microservice uses the Singleton design pattern. It allows us to not need to 
 
 # State Models
 
+## Triage State Model
+
+![Triage state diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/fdcaa4d3-5af3-4325-8144-afd61ee76386)
+
 ## Notification State Model
 
 The notification stateful behavior shown in the diagram below is the process of the user requesting an email notification. The diagram starts with the request for a notification being received after which we send a request to the login service's validate endpoint to check the user is who they say they are. If we received 200 the user gets sent the notification otherwise, they do not.
