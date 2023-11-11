@@ -45,6 +45,9 @@ What about bind mechanisms availability?
 
 # Design Patterns
 
+## Triage Pattern
+For the Triage Microservice, we decided it would be best to implement the **chain of responsibility** design pattern. This makes the most sense as we preform multiple validity checks on the form data as well as user token before preforming the actual triage. When the API receives a POST request, the primary handler is first called. This request is then passed onto a validate token and form function. If both checks are passed and the data meets the standard of the triaging function, the form input is triaged and the diagnosis is returned.
+
 # State Models
 
 ## Notification State Model
