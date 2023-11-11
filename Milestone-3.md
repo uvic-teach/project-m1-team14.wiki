@@ -19,9 +19,8 @@ The heart beat function Azure lets us configure a function we can periodically p
 ## Checklist
 
 ### Allocation of Responsibility
-Which unit(s) need to be available (highly?)?
 
-Who detects / prevents / repairs failures?
+The Login/Register and the Triage Microservices need to be available as much as possible as they are required for the user to be recommended to the ER or anywhere else. The notification system does not need to be as highly available. The Login/Register and Triage microservices are implemented using cloud service providers which allows for automatic error detection in some cases, otherwise for all microservices it is up to the assigned group members. Error prevention and repair is fully up to the group members to decide amongst themselves.
 
 ### Coordination Model
 Who coordinates work under faulty conditions?
@@ -51,6 +50,8 @@ Is the availability plan working for all variations to choose from?
 What about bind mechanisms availability?
 
 ### Choice of Technology
+
+The choice of technologies used was fully up to the implementing group members. In the case of the notification microservice the choice of docker and python for the microservice was for ease of implementation and ease of deployment. As the microservice is for notifications, the performance is not as important. 
 
 # Design Patterns
 
