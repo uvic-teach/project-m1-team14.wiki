@@ -27,6 +27,8 @@ Who coordinates work under faulty conditions?
 
 Who coordinates repairs / reintroductions?
 
+The responsibility of repairs and work under faulty conditions depends on the microservice and their respective teams. While the issues may be isolated to a sigle microservice, the effected team will always relay any issues / bugs / repairs to the entire development team in case of any possible bugs it may cause for other microservices that have dependencies.
+
 ### Data Model
 What data needs to be available (highly?) ?
 
@@ -51,7 +53,7 @@ What about bind mechanisms availability?
 
 ### Choice of Technology
 
-The choice of technologies used was fully up to the implementing group members. In the case of the notification microservice the choice of docker and python for the microservice was for ease of implementation and ease of deployment. As the microservice is for notifications, the performance is not as important. 
+The choice of technologies used was fully up to the implementing group members. In the case of the notification microservice the choice of docker and python for the microservice was for ease of implementation and ease of deployment. As the microservice is for notifications, the performance is not as important. The triage microservice decided to use Python for the ease of use with Azure as the cloud service as it came with many beneficial monitoring functions.
 
 # Design Patterns
 
