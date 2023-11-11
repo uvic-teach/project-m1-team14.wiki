@@ -11,6 +11,11 @@ This tactic is manifested in our design through our dockerization of our microse
 ### Triage Microservice
 The Triage microservice attempts to implement two different availability tactics through exception detection and a heartbeat function. Exception detection is added through the a function that checks the validity of the form data to ensure all attributes are present. This prevents invalid form data from passing through the initial front end check and being passed onto the triage function. This can easily be tested by providing invalid form data with missing attributes and data to see if the exception is detected.
 
+The heart beat function Azure lets us configure a function we can periodically ping in certain intervals to make sure our current instance is running correctly. If the ping does not pass the check, the instance is temporary removed from the load balancer until it can restart successfully. Below is an image of the basic set up and the code can be find within a repository.
+
+![Healthy Instances](https://github.com/uvic-teach/project-m1-team14/blob/main/images/triaging/healthinstances.png)
+![heart beat configuration](https://github.com/uvic-teach/project-m1-team14/blob/main/images/triaging/heartbeat.png)
+
 ## Checklist
 
 ### Allocation of Responsibility
