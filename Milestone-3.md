@@ -57,6 +57,9 @@ What about bind mechanisms availability?
 ## Triage Pattern
 For the Triage Microservice, we decided it would be best to implement the **chain of responsibility** design pattern. This makes the most sense as we preform multiple validity checks on the form data as well as user token before preforming the actual triage. When the API receives a POST request, the primary handler is first called. This request is then passed onto a validate token and form function. If both checks are passed and the data meets the standard of the triaging function, the form input is triaged and the diagnosis is returned.
 
+## Notification Microservice
+Our microservice uses the Singleton design pattern. It allows us to not need to deal with priority or scheduling that comes with something like chain of responsibility. In a real world scenario with a larger user base singleton would not work very well, but with a small user base or our current scenario singleton can serve users just fine. An upside that we do have using singleton is we will never have to deal with multiple notifications being sent accidentally, and bad actors using this maliciously as we only have the one service able to process requests.
+
 # State Models
 
 ## Notification State Model
@@ -77,6 +80,6 @@ Our team has also decided to use GitHub Issues to help allocate tasks and keep d
 |----------------------|------------|-----------------------------------------------------------------|
 | Aman Palod           | V00968304  |  |
 | Brennan McMicking    | V00939944  |  |
-| Payne Jones          | V00941757  | |
+| Payne Jones          | V00941757  | Creation of notif state model, activity diagram, wiki contributions and assistance where needed|
 | Andrew Hu            | V00966409  | Implementation of code and testing of Triage MS Sprint #1, implementation & full documentation of two availability tactics and design pattern |
 | Kyle Stang           | V00935810  |  |
