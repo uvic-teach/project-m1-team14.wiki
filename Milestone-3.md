@@ -5,7 +5,11 @@ Graceful Degradation <br>
 Exception Handling / Sanity Check / Exception Detection <br>
 Logging / Retry : Notification Microservice<br>
 
+### Notification Microservice
 This tactic is manifested in our design through our dockerization of our microservice. In this dockerfile we added the ability to restart on failure. This allows for more resilience and availability for our microservice. Our quality attributes will have been met when we can intentionally stop the microservice and it will restart on its own.
+
+### Triage Microservice
+The Triage microservice attempts to implement two different availability tactics through exception detection and a heartbeat function. Exception detection is added through the a function that checks the validity of the form data to ensure all attributes are present. This prevents invalid form data from passing through the initial front end check and being passed onto the triage function. This can easily be tested by providing invalid form data with missing attributes and data to see if the exception is detected.
 
 ## Checklist
 
