@@ -1,5 +1,37 @@
 # Incremental Construction
 
+Milestone 3 and Milestone 4 Goals for Microservices
+
+###Login/Register Microservice
+* Sprint for Milestone 3:
+
+Focus on enhancing security during the registration process. Implement a method where passwords are not single-hashed by the user, but rather processed through a more secure, internally managed hashing mechanism. This step will significantly improve the security of user credentials.
+
+* Sprint for Milestone 4:
+
+The goal is to refine the user identification process. Require that the username is in an email format. This change will standardize the login process and potentially enhance the security and manageability of user accounts.
+
+###Triage Microservice
+
+Sprint for Milestone 3:
+
+* The primary objective is to establish secure and seamless session continuity. Implement token validation received from the Login/Register microservice. This validation ensures that users can verify their identity and continue their session without interruption.
+
+Sprint for Milestone 4:
+
+* The focus will shift to personalizing user interaction. Based on the triage diagnosis, customize the ER message to make the communication more relevant and informative. This customization will enable more targeted and effective responses.
+
+###Notification Microservice
+
+* Sprint for Milestone 3:
+
+Set up an SMTP server and enable the microservice to send email notifications to users. This step is foundational, ensuring that the basic functionality of sending out emails is in place and operational.
+
+* Sprint for Milestone 4:
+
+Enhance the email service to receive data from the Triage microservice. This integration will allow the email content to be tailored to specific user needs, making the notifications more personalized and relevant.
+
+
 # Architectural Tactics
 Graceful Degradation <br>
 Exception Handling / Sanity Check / Exception Detection <br>
