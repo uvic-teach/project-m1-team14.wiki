@@ -123,7 +123,7 @@ The behavior that we are modeling here is the process of the user logging in / r
 Our team has also decided to use GitHub Issues to help allocate tasks and keep documentation of who is doing what. For example, each team has a sprint issue where their respective team members can comment about their progress.
 | Name                 | V#         | Contribution                                                    |
 |----------------------|------------|-----------------------------------------------------------------|
-| Aman Palod           | V00968304  | Triage state model, availability tactics, wiki contributions and assistance where needed |
+| Aman Palod           | V00968304  | Incremental Construction, Triage state model, availability tactics, wiki contributions and assistance where needed |
 | Brennan McMicking    | V00939944  |  |
 | Payne Jones          | V00941757  | Creation of notif state model, activity diagram, wiki contributions and assistance where needed|
 | Andrew Hu            | V00966409  | Implementation of code and testing of Triage MS Sprint #1, implementation & full documentation of two availability tactics and design pattern |
