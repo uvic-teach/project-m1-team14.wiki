@@ -107,6 +107,9 @@ Our microservice uses the Singleton design pattern. It allows us to not need to 
 
 # State Models
 
+The account-handling microservice controls the state of user accounts and their active authentication tokens. It has two databases: the accounts database and the tokens database. The accounts database is the authority on who is a registered user on the platform while the tokens database is the authority on existing session tokens, their associated username, and their expiration time. When a user registers, the microservice creates a record for them in the accounts database and a new token in the tokens database, returning the token to them. When the user logs in, the microservice verifies that their credentials are correct and if so creates a new token for them in the tokens database, again returning this new token to the user. The user can then pass this token to other microservices in the Triage system who can communicate directly with the validate endpoint to ensure that the token is valid and not expired.
+![Login/register/validate state diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/galactis_state_diagram.png)
+
 ## Triage State Model
 
 The notification stateful behavior shown in the diagram below is the process of the triage microservice. The user begins by entering the details in the input form. Then the system checks if the input is valid, if not, then the system throws an error message and asks the user to re-enter the form with valid details/format. After the form is validated, the systems checks for the validity of the user through a validation token. If the user is valid, then the system returns the triage result and terminates the process. Otherwise, the system throws an invalid user error and terminates the process. 
