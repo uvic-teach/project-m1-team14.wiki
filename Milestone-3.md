@@ -67,10 +67,10 @@ The responsibility of repairs and work under faulty conditions depends on the mi
 
 ### Data Model
 What data needs to be available (highly?) ?
-
 What failures may be thrown from data unavailability / incorrectness?
-
 Can faulty data be ignored, cached, recovered ... ?
+
+User data, triage results, login credentials should be always available/or for the most time. High availability and accuracy are essential. Ignoring any faulty behaviour is not advisable and should be rectified on the earliest.
 
 ### Mapping among elements
 Which artifacts may produce faults?
@@ -84,11 +84,6 @@ Can we predict unavailability?
 
 The key resources would be server uptime, API's functionality, database integrity, and network connectivity. Our microservices are sort of inter dependent on each other, for example, the triage microservice depends on the login/register microservice to validate the user login and then produce the triage results. Similarly the email notification MS is also dependant on the login/register MS. 
 Regular monitoring and historical data analysis could be implemented to best predict the unavailability/downtime of the system or one of the microservices. Predictive maintenance should be implemented where applicable and feasible. 
-
-### Binding Time
-Is the availability plan working for all variations to choose from?
-
-What about bind mechanisms availability?
 
 ### Choice of Technology
 
