@@ -67,7 +67,10 @@ Our microservice uses the Singleton design pattern. It allows us to not need to 
 
 ## Triage State Model
 
+The notification stateful behavior shown in the diagram below is the process of the triage microservice. The user begins by entering the details in the input form. Then the system checks if the input is valid, if not, then the system throws an error message and asks the user to re-enter the form with valid details/format. After the form is validated, the systems checks for the validity of the user through a validation token. If the user is valid, then the system returns the triage result and terminates the process. Otherwise, the system throws an invalid user error and terminates the process. 
+
 ![Triage state diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/fdcaa4d3-5af3-4325-8144-afd61ee76386)
+
 
 ## Notification State Model
 
