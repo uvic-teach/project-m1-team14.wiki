@@ -31,6 +31,7 @@ Set up an SMTP server and enable the microservice to send email notifications to
 
 Enhance the email service to receive data from the Triage microservice. This integration will allow the email content to be tailored to specific user needs, making the notifications more personalized and relevant.
 
+The triage microservice is on track as per the goals set by the end of milestone 3 and there are no adjustments for milestone 4. 
 
 # Architectural Tactics
 Graceful Degradation <br>
