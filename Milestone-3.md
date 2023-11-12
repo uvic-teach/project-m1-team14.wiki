@@ -38,13 +38,15 @@ Can faulty data be ignored, cached, recovered ... ?
 
 ### Mapping among elements
 Which artifacts may produce faults?
-
 How can they be reconfigured? and how quickly?
 
-### Resource Management
-What resources need to be available (highly?) ?
+Faulty behavior could be showcased by API's and microservices, database, or the user interface. These should be monitored on a regular basis to deal with any faults in the most efficient manner. Some reconfiguration strategies should be planned in advance for quick and flexible response and damage control. Regular training of team members on fault management and resolution would also be beneficial in the long term. 
 
+### Resource Management
+What resources need to be available(highly?)?
 Can we predict unavailability?
+
+The key resources would be server uptime, API's functionality, database integrity, and network connectivity. Regular monitoring and historical data analysis could be implemented to best predict the unavailability/downtime of the system or part of a system. Predictive maintenance should be implemented where applicable and feasible. 
 
 ### Binding Time
 Is the availability plan working for all variations to choose from?
