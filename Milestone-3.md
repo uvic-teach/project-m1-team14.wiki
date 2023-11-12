@@ -31,12 +31,9 @@ Set up an SMTP server and enable the microservice to send email notifications to
 
 Enhance the email service to receive data from the Triage microservice. This integration will allow the email content to be tailored to specific user needs, making the notifications more personalized and relevant.
 
-The triage microservice is on track as per the goals set by the end of milestone 3 and there are no adjustments for milestone 4. 
+The triage microservice is on track as per the goals set by the end of milestone 3 and there are no adjustments for milestone 4. No adjustments needed for the login/ register microservice. We did not setup a local SMTP server, instead connected to a email provider proton to send the emails that way, but no adjustments needed.
 
 # Architectural Tactics
-Graceful Degradation <br>
-Exception Handling / Sanity Check / Exception Detection <br>
-Logging / Retry : Notification Microservice<br>
 
 ### Login/Register Microservice
 This microservice uses graceful degradation to maintain high availability. The microservice runs in three separate AWS Lambdas which allows for automatic scaling based on usage load. As a result, if the Login endpoint goes down, it will not bring down the Register or Validate endpoints with it. The two points of failure are the account database and token database. If those go down then the endpoints fundamentally cannot work.
@@ -59,28 +56,18 @@ The heart beat function Azure lets us configure a function we can periodically p
 The Login/Register and the Triage Microservices need to be available as much as possible as they are required for the user to be recommended to the ER or anywhere else. The notification system does not need to be as highly available. The Login/Register and Triage microservices are implemented using cloud service providers which allows for automatic error detection in some cases, otherwise for all microservices it is up to the assigned group members. Error prevention and repair is fully up to the group members to decide amongst themselves.
 
 ### Coordination Model
-Who coordinates work under faulty conditions?
-
-Who coordinates repairs / reintroductions?
 
 The responsibility of repairs and work under faulty conditions depends on the microservice and their respective teams. While the issues may be isolated to a sigle microservice, the effected team will always relay any issues / bugs / repairs to the entire development team in case of any possible bugs it may cause for other microservices that have dependencies.
 
 ### Data Model
-What data needs to be available (highly?) ?
-What failures may be thrown from data unavailability / incorrectness?
-Can faulty data be ignored, cached, recovered ... ?
 
 User data, triage results, login credentials should be always available/or for the most time. High availability and accuracy are essential. Ignoring any faulty behaviour is not advisable and should be rectified on the earliest.
 
 ### Mapping among elements
-Which artifacts may produce faults?
-How can they be reconfigured? and how quickly?
 
 Faulty behavior could be showcased by API's and microservices, database, or the user interface. These should be monitored on a regular basis to deal with any faults in the most efficient manner. Some reconfiguration strategies should be planned in advance for quick and flexible response and damage control. Regular training of team members on fault management and resolution would also be beneficial in the long term. 
 
 ### Resource Management
-What resources need to be available(highly?)?
-Can we predict unavailability?
 
 The key resources would be server uptime, API's functionality, database integrity, and network connectivity. Our microservices are sort of inter dependent on each other, for example, the triage microservice depends on the login/register microservice to validate the user login and then produce the triage results. Similarly the email notification MS is also dependant on the login/register MS. 
 Regular monitoring and historical data analysis could be implemented to best predict the unavailability/downtime of the system or one of the microservices. Predictive maintenance should be implemented where applicable and feasible. 
@@ -103,6 +90,7 @@ Our microservice uses the Singleton design pattern. It allows us to not need to 
 # State Models
 
 The account-handling microservice controls the state of user accounts and their active authentication tokens. It has two databases: the accounts database and the tokens database. The accounts database is the authority on who is a registered user on the platform while the tokens database is the authority on existing session tokens, their associated username, and their expiration time. When a user registers, the microservice creates a record for them in the accounts database and a new token in the tokens database, returning the token to them. When the user logs in, the microservice verifies that their credentials are correct and if so creates a new token for them in the tokens database, again returning this new token to the user. The user can then pass this token to other microservices in the Triage system who can communicate directly with the validate endpoint to ensure that the token is valid and not expired.
+
 ![Login/register/validate state diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/galactis_state_diagram.png)
 
 ## Triage State Model
