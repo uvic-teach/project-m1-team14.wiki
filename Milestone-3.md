@@ -2,7 +2,7 @@
 
 Milestone 3 and Milestone 4 Goals for Microservices
 
-###Login/Register Microservice
+### Login/Register Microservice
 * Sprint for Milestone 3:
 
 Focus on enhancing security during the registration process. Implement a method where passwords are not single-hashed by the user, but rather processed through a more secure, internally managed hashing mechanism. This step will significantly improve the security of user credentials.
@@ -11,7 +11,7 @@ Focus on enhancing security during the registration process. Implement a method 
 
 The goal is to refine the user identification process. Require that the username is in an email format. This change will standardize the login process and potentially enhance the security and manageability of user accounts.
 
-###Triage Microservice
+### Triage Microservice
 
 Sprint for Milestone 3:
 
@@ -21,7 +21,7 @@ Sprint for Milestone 4:
 
 * The focus will shift to personalizing user interaction. Based on the triage diagnosis, customize the ER message to make the communication more relevant and informative. This customization will enable more targeted and effective responses.
 
-###Notification Microservice
+### Notification Microservice
 
 * Sprint for Milestone 3:
 
@@ -37,6 +37,9 @@ The triage microservice is on track as per the goals set by the end of milestone
 Graceful Degradation <br>
 Exception Handling / Sanity Check / Exception Detection <br>
 Logging / Retry : Notification Microservice<br>
+
+### Login/Register Microservice
+This microservice uses graceful degradation to maintain high availability. The microservice runs in three separate AWS Lambdas which allows for automatic scaling based on usage load. As a result, if the Login endpoint goes down, it will not bring down the Register or Validate endpoints with it. The two points of failure are the account database and token database. If those go down then the endpoints fundamentally cannot work.
 
 ### Notification Microservice
 This tactic is manifested in our design through our dockerization of our microservice. In this dockerfile we added the ability to restart on failure. This allows for more resilience and availability for our microservice. Our quality attributes will have been met when we can intentionally stop the microservice and it will restart on its own.
