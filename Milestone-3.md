@@ -46,7 +46,8 @@ Faulty behavior could be showcased by API's and microservices, database, or the 
 What resources need to be available(highly?)?
 Can we predict unavailability?
 
-The key resources would be server uptime, API's functionality, database integrity, and network connectivity. Regular monitoring and historical data analysis could be implemented to best predict the unavailability/downtime of the system or part of a system. Predictive maintenance should be implemented where applicable and feasible. 
+The key resources would be server uptime, API's functionality, database integrity, and network connectivity. Our microservices are sort of inter dependent on each other, for example, the triage microservice depends on the login/register microservice to validate the user login and then produce the triage results. Similarly the email notification MS is also dependant on the login/register MS. 
+Regular monitoring and historical data analysis could be implemented to best predict the unavailability/downtime of the system or one of the microservices. Predictive maintenance should be implemented where applicable and feasible. 
 
 ### Binding Time
 Is the availability plan working for all variations to choose from?
