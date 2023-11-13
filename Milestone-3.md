@@ -120,4 +120,4 @@ Our team has also decided to use GitHub Issues to help allocate tasks and keep d
 | Brennan McMicking    | V00939944  | Login/register microservice implementation, frontend development, login/register state model, assistance as needed |
 | Payne Jones          | V00941757  | Creation of notif state model, activity diagram, wiki contributions and assistance where needed|
 | Andrew Hu            | V00966409  | Implementation of code and testing of Triage MS Sprint #1, implementation & full documentation of two availability tactics and design pattern |
-| Kyle Stang           | V00935810  |  |
+| Kyle Stang           | V00935810  | Designed and wrote the notification and scheduling microservice. Bug fixes, work on frontend microservice and, helping as needed |
