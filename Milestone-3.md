@@ -13,13 +13,13 @@ The goal is to refine the user identification process. Require that the username
 
 ### Triage Microservice
 
-Sprint for Milestone 3:
+* Sprint for Milestone 3:
 
-* The primary objective is to establish secure and seamless session continuity. Implement token validation received from the Login/Register microservice. This validation ensures that users can verify their identity and continue their session without interruption.
+The primary objective is to establish secure and seamless session continuity. Implement token validation received from the Login/Register microservice. This validation ensures that users can verify their identity and continue their session without interruption.
 
-Sprint for Milestone 4:
+* Sprint for Milestone 4:
 
-* The focus will shift to personalizing user interaction. Based on the triage diagnosis, customize the ER message to make the communication more relevant and informative. This customization will enable more targeted and effective responses.
+The focus will shift to personalizing user interaction. Based on the triage diagnosis, customize the ER message to make the communication more relevant and informative. This customization will enable more targeted and effective responses.
 
 ### Notification Microservice
 
