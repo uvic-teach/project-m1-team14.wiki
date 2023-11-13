@@ -117,7 +117,7 @@ Our team has also decided to use GitHub Issues to help allocate tasks and keep d
 | Name                 | V#         | Contribution                                                    |
 |----------------------|------------|-----------------------------------------------------------------|
 | Aman Palod           | V00968304  | Incremental Construction, Triage state model, availability tactics, wiki contributions and assistance where needed |
-| Brennan McMicking    | V00939944  |  |
+| Brennan McMicking    | V00939944  | Login/register microservice implementation, frontend development, login/register state model, assistance as needed |
 | Payne Jones          | V00941757  | Creation of notif state model, activity diagram, wiki contributions and assistance where needed|
 | Andrew Hu            | V00966409  | Implementation of code and testing of Triage MS Sprint #1, implementation & full documentation of two availability tactics and design pattern |
 | Kyle Stang           | V00935810  |  |
