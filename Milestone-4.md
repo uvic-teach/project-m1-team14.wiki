@@ -24,6 +24,11 @@ The views are all documented using the following five categories.
 
 **Context Diagram**: This section contains a context diagram that shows the scope of the part of the system represented by this view. Typically, this diagram will show the scope of the view as a box surrounded by other boxes representing external entities. Lines are used to show the relations between the view's part of the system and the external entities.
 
+### Triage Microservice
+
+![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/59db5273-5c0e-47db-86e8-fcaf69dcb988)
+
+
 **Variability Guide**: This is used to describe variability mechanisms that the system is using in the portion described in the view. It will also describe how the variability mechanisms may be used, like how and when (build time, deploy time, run time).
 
 Examples of variability include optional components (e.g., plug-ins, add-ons); configurable replication of components and connectors; selection among different implementations of an element or different vendors; parameterized values set in build flags, .properties files, .ini files, or other config files.
