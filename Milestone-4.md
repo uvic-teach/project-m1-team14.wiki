@@ -40,7 +40,7 @@ For our technology stack, we chose to go with a culmination of Python and Flask 
 For deployment, we chose Microsoft Azure as it provides realiable cloud infrastructure with scalability options. This choice ensures that the triage service can handle varying loads effectively and offers integration possibilities with other Azure services for enhanced functionality.
 Additionally, using POST requests ensures that user data is sent securely and is not exposed in URL parameters. This aligns with the need for privacy and security in healthcare applications.
 
-On the contrary, we rejected the idea of using a more complex framework instead of Flask mainly due to the increased complexity and potential overhead, which might not be necessary for the scope of the triage microservice. We also avoided hardcoding operational parameters to allow for greater flexibility and adaptability to different deployment environments and user requirements. 
+On the contrary, we rejected the idea of using a more complex framework instead of Flask mainly due to the increased complexity and potential overhead, which might not be necessary for the scope of the triage microservice. We also avoided hardcoding operational parameters in favor of configurable parameters to allow for greater flexibility and adaptability to different deployment environments and user requirements. 
 
 ### Allocation view - Deployment Diagram
 
