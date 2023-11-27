@@ -21,6 +21,7 @@ The views are all documented using the following five categories.
 
 ![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/b88fa77c-092f-47da-9330-20cba6990190)
 
+During the triage, the user begins by entering the details in the input form. Then the system checks if the input is valid, if not, then the system throws an error message and asks the user to re-enter the form with valid details/format. After the form is validated, the systems checks for the validity of the user through a validation token. If the user is valid, then the system returns the triage result and terminates the process. Otherwise, the system throws an invalid user error and terminates the process.
 
 **Context Diagram**: This section contains a context diagram that shows the scope of the part of the system represented by this view. Typically, this diagram will show the scope of the view as a box surrounded by other boxes representing external entities. Lines are used to show the relations between the view's part of the system and the external entities.
 
