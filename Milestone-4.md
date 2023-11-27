@@ -11,7 +11,7 @@ The views are all documented using the following five categories.
 
 **Primary Presentation** This is the representation of the view, usually a diagram. It shows software elements and relations between them.
 
-Find more documentation about 
+Find information in detail about our system [here](https://github.com/uvic-teach/project-m1-team14/wiki/Milestone-1-%E2%80%90-Use-Case-Model)
 ![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/baa6c630-dadb-4f52-a379-0f2be918fa73)
 
 ![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/00c69cb2-309d-4add-b663-2c8055418dd2)
