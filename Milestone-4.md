@@ -36,8 +36,15 @@ Examples of variability include optional components (e.g., plug-ins, add-ons); c
 **Rationale**: Finally, describe the reasoning behind all significant design decisions within the scope of the view. Additionally, describe any significant alternative decisions that were rejected. Often this reasoning will include assumptions, constraints, results of analyses or experiments, and any requirements that were architecturally significant enough to affect the view.
 
 ## Triage Microservice
+For our technology stack, we chose to go with a culmination of Python and Flask as they offer robust, lightweight backend processing for the constraints of our system. Flask offers simplicity and felxibility, making it suitable for rapidly developing and deploying a microservice like triage. 
+For deployment, we chose Microsoft Azure as it provides realiable cloud infrastructure with scalability options. This choice ensures that the triage service can handle varying loads effectively and offers integration possibilities with other Azure services for enhanced functionality.
+Additionally, using POST requests ensures that user data is sent securely and is not exposed in URL parameters. This aligns with the need for privacy and security in healthcare applications.
+
+On the contrary, we rejected the idea of using a more complex framework instead of Flask mainly due to the increased complexity and potential overhead, which might not be necessary for the scope of the triage microservice. We also avoided hardcoding operational parameters to allow for greater flexibility and adaptability to different deployment environments and user requirements. 
 
 ### Allocation view - Deployment Diagram
+
+
 
 ![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/2a51318b-55e4-4883-81c2-4863b58d6368)
 
