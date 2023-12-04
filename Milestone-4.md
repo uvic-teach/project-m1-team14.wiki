@@ -37,6 +37,10 @@ During the triage, the user begins by entering the details in the input form. Th
 
 Examples of variability include optional components (e.g., plug-ins, add-ons); configurable replication of components and connectors; selection among different implementations of an element or different vendors; parameterized values set in build flags, .properties files, .ini files, or other config files.
 
+## Triage Microservice
+
+Depending on the demand and load, the triage microservice could be designed for configurable replication through Microsoft Azure's in-built scaling feature. This would allow scaling up the service during peak hours or scaling down during off-peak times, ensuring efficient resource usage. It gives the option to scale between 1-3 instances of the services on the current plan. 
+
 **Rationale**: Finally, describe the reasoning behind all significant design decisions within the scope of the view. Additionally, describe any significant alternative decisions that were rejected. Often this reasoning will include assumptions, constraints, results of analyses or experiments, and any requirements that were architecturally significant enough to affect the view.
 
 ## Triage Microservice
@@ -44,7 +48,9 @@ For our technology stack, we chose to go with a culmination of Python and Flask 
 For deployment, we chose Microsoft Azure as it provides realiable cloud infrastructure with scalability options. This choice ensures that the triage service can handle varying loads effectively and offers integration possibilities with other Azure services for enhanced functionality.
 Additionally, using POST requests ensures that user data is sent securely and is not exposed in URL parameters. This aligns with the need for privacy and security in healthcare applications.
 
-On the contrary, we rejected the idea of using a more complex framework instead of Flask mainly due to the increased complexity and potential overhead, which might not be necessary for the scope of the triage microservice. We also avoided hardcoding operational parameters in favor of configurable parameters to allow for greater flexibility and adaptability to different deployment environments and user requirements. 
+On the contrary, we rejected the idea of using a more complex framework instead of Flask mainly due to the increased complexity and potential overhead, which might not be necessary for the scope of the triage microservice. We also avoided hardcoding operational parameters in favor of configurable parameters to allow for greater flexibility and adaptability to different deployment environments and user requirements.
+
+Y-statement: Flask was selected over a more complex framework for its simplicity and minimal overhead, ensuring that the development and maintenance of the triage microservice remain efficient and straightforward. This approach aligns with the need for a lightweight, agile solution that can be rapidly developed, easily updated, and smoothly integrated with other systems, without the additional complexities and potential performance trade-offs that might come with a more intricate framework. 
 
 ### Allocation view - Deployment Diagram
 
