@@ -9,7 +9,8 @@ to do:
 ### How View is Documented
 The views are all documented using the following five categories.
 
-**Primary Presentation** This is the representation of the view, usually a diagram. It shows software elements and relations between them.
+## Primary Presentation
+This is the representation of the view, usually a diagram. It shows software elements and relations between them.
 
 Find detailed information about our system [here](https://github.com/uvic-teach/project-m1-team14/wiki/Milestone-1-%E2%80%90-Use-Case-Model)
 
@@ -18,7 +19,8 @@ Find detailed information about our system [here](https://github.com/uvic-teach/
 ![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/00c69cb2-309d-4add-b663-2c8055418dd2)
 
 
-**Element Catalog**: This contains information about every element in the view as shown in Primary Presentation section. The additional information about each element includes Elements and their Properties, Relations and their Properties, Element Interfaces, and Element Behaviour. It may also include interface specifications and behaviour diagrams like sequence diagrams.
+## Element Catalog
+This contains information about every element in the view as shown in Primary Presentation section. The additional information about each element includes Elements and their Properties, Relations and their Properties, Element Interfaces, and Element Behaviour. It may also include interface specifications and behaviour diagrams like sequence diagrams.
 
 ### Triage Microservice
 
@@ -26,14 +28,16 @@ Find detailed information about our system [here](https://github.com/uvic-teach/
 
 During the triage, the user begins by entering the details in the input form. Then the system checks if the input is valid, if not, then the system throws an error message and asks the user to re-enter the form with valid details/format. After the form is validated, the systems checks for the validity of the user through a validation token. If the user is valid, then the system returns the triage result and terminates the process. Otherwise, the system throws an invalid user error and terminates the process.
 
-**Context Diagram**: This section contains a context diagram that shows the scope of the part of the system represented by this view. Typically, this diagram will show the scope of the view as a box surrounded by other boxes representing external entities. Lines are used to show the relations between the view's part of the system and the external entities.
+## Context Diagram 
+This section contains a context diagram that shows the scope of the part of the system represented by this view. Typically, this diagram will show the scope of the view as a box surrounded by other boxes representing external entities. Lines are used to show the relations between the view's part of the system and the external entities.
 
 ### Triage Microservice
 
 ![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/59db5273-5c0e-47db-86e8-fcaf69dcb988)
 
 
-**Variability Guide**: This is used to describe variability mechanisms that the system is using in the portion described in the view. It will also describe how the variability mechanisms may be used, like how and when (build time, deploy time, run time).
+## Variability Guide
+This is used to describe variability mechanisms that the system is using in the portion described in the view. It will also describe how the variability mechanisms may be used, like how and when (build time, deploy time, run time).
 
 Examples of variability include optional components (e.g., plug-ins, add-ons); configurable replication of components and connectors; selection among different implementations of an element or different vendors; parameterized values set in build flags, .properties files, .ini files, or other config files.
 
@@ -41,7 +45,8 @@ Examples of variability include optional components (e.g., plug-ins, add-ons); c
 
 Depending on the demand and load, the triage microservice could be designed for configurable replication through Microsoft Azure's in-built scaling feature. This would allow scaling up the service during peak hours or scaling down during off-peak times, ensuring efficient resource usage. It gives the option to scale between 1-3 instances of the services on the current plan. 
 
-**Rationale**: Finally, describe the reasoning behind all significant design decisions within the scope of the view. Additionally, describe any significant alternative decisions that were rejected. Often this reasoning will include assumptions, constraints, results of analyses or experiments, and any requirements that were architecturally significant enough to affect the view.
+## Rationale 
+Finally, describe the reasoning behind all significant design decisions within the scope of the view. Additionally, describe any significant alternative decisions that were rejected. Often this reasoning will include assumptions, constraints, results of analyses or experiments, and any requirements that were architecturally significant enough to affect the view.
 
 ### Triage Microservice
 For our technology stack, we chose to go with a culmination of Python and Flask as they offer robust, lightweight backend processing for the constraints of our system. Flask offers simplicity and felxibility, making it suitable for rapidly developing and deploying a microservice like triage. 
