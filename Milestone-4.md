@@ -35,6 +35,10 @@ This section contains a context diagram that shows the scope of the part of the 
 
 ![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/59db5273-5c0e-47db-86e8-fcaf69dcb988)
 
+### Notification Microservice
+
+image
+
 
 ## Variability Guide
 This is used to describe variability mechanisms that the system is using in the portion described in the view. It will also describe how the variability mechanisms may be used, like how and when (build time, deploy time, run time).
@@ -44,6 +48,10 @@ Examples of variability include optional components (e.g., plug-ins, add-ons); c
 ### Triage Microservice
 
 Depending on the demand and load, the triage microservice could be designed for configurable replication through Microsoft Azure's in-built scaling feature. This would allow scaling up the service during peak hours or scaling down during off-peak times, ensuring efficient resource usage. It gives the option to scale between 1-3 instances of the services on the current plan. 
+
+### Notification Microservice
+
+Since the service is implemented within Docker, it can be augmented using Kubernetes to automatically scale the number of instances based on demand. Options to do so include a private server, or a managed Kubernetes instance such AWS's EKS. Other variations include the choice of email server to send the notification emails, which can be configured at build time. Finally, the contents of the emails can be left as the default, or can be configured on a per-request basis at runtime. This allows the service to adapt to the demands and changing requirements of the medical system.
 
 ## Rationale 
 Finally, describe the reasoning behind all significant design decisions within the scope of the view. Additionally, describe any significant alternative decisions that were rejected. Often this reasoning will include assumptions, constraints, results of analyses or experiments, and any requirements that were architecturally significant enough to affect the view.
