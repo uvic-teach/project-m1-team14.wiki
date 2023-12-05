@@ -14,9 +14,9 @@ This is the representation of the view, usually a diagram. It shows software ele
 
 Find detailed information about our system [here](https://github.com/uvic-teach/project-m1-team14/wiki/Milestone-1-%E2%80%90-Use-Case-Model)
 
-![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/baa6c630-dadb-4f52-a379-0f2be918fa73)
+![use case diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/baa6c630-dadb-4f52-a379-0f2be918fa73)
 
-![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/00c69cb2-309d-4add-b663-2c8055418dd2)
+![component connector diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/00c69cb2-309d-4add-b663-2c8055418dd2)
 
 
 ## Element Catalog
@@ -24,16 +24,20 @@ This contains information about every element in the view as shown in Primary Pr
 
 ### Triage Microservice
 
-![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/b88fa77c-092f-47da-9330-20cba6990190)
+![triage state diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/b88fa77c-092f-47da-9330-20cba6990190)
 
 During the triage, the user begins by entering the details in the input form. Then the system checks if the input is valid, if not, then the system throws an error message and asks the user to re-enter the form with valid details/format. After the form is validated, the systems checks for the validity of the user through a validation token. If the user is valid, then the system returns the triage result and terminates the process. Otherwise, the system throws an invalid user error and terminates the process.
+
+### Notification Microservice
+
+![notification state diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/notifstatediagram.png)
 
 ## Context Diagram 
 This section contains a context diagram that shows the scope of the part of the system represented by this view. Typically, this diagram will show the scope of the view as a box surrounded by other boxes representing external entities. Lines are used to show the relations between the view's part of the system and the external entities.
 
 ### Triage Microservice
 
-![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/59db5273-5c0e-47db-86e8-fcaf69dcb988)
+![triage context diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/59db5273-5c0e-47db-86e8-fcaf69dcb988)
 
 ### Notification Microservice
 
@@ -57,8 +61,8 @@ Since the service is implemented within Docker, it can be augmented using Kubern
 Finally, describe the reasoning behind all significant design decisions within the scope of the view. Additionally, describe any significant alternative decisions that were rejected. Often this reasoning will include assumptions, constraints, results of analyses or experiments, and any requirements that were architecturally significant enough to affect the view.
 
 ### Triage Microservice
-For our technology stack, we chose to go with a culmination of Python and Flask as they offer robust, lightweight backend processing for the constraints of our system. Flask offers simplicity and felxibility, making it suitable for rapidly developing and deploying a microservice like triage. 
-For deployment, we chose Microsoft Azure as it provides realiable cloud infrastructure with scalability options. This choice ensures that the triage service can handle varying loads effectively and offers integration possibilities with other Azure services for enhanced functionality.
+For our technology stack, we chose to go with a culmination of Python and Flask as they offer robust, lightweight backend processing for the constraints of our system. Flask offers simplicity and flexibility, making it suitable for rapidly developing and deploying a microservice like triage. 
+For deployment, we chose Microsoft Azure as it provides reliable cloud infrastructure with scalability options. This choice ensures that the triage service can handle varying loads effectively and offers integration possibilities with other Azure services for enhanced functionality.
 Additionally, using POST requests ensures that user data is sent securely and is not exposed in URL parameters. This aligns with the need for privacy and security in healthcare applications.
 
 On the contrary, we rejected the idea of using a more complex framework instead of Flask mainly due to the increased complexity and potential overhead, which might not be necessary for the scope of the triage microservice. We also avoided hardcoding operational parameters in favor of configurable parameters to allow for greater flexibility and adaptability to different deployment environments and user requirements.
@@ -67,7 +71,7 @@ Y-statement: Flask was selected over a more complex framework for its simplicity
 
 
 ### Notification Microservice
-The notificaiton microservice is written in Python. It uses a Flask web server to listen for and respond to requests.
+The notification microservice is written in Python. It uses a Flask web server to listen for and respond to requests.
 We chose Python because it's easy to write, read, and maintain. It also has a healthy ecosystem of libraries and information
 which makes the implementation easier. Flask was chosen as the web server because it's simple, efficient, and well-supported.
 It's easy to get the request data and craft a response. We felt it was more suitable than more complex options because the
@@ -81,13 +85,14 @@ is available.
 
 The entire service is hosted in Docker containers. They provide a standardized sandbox that can be created on any computer,
 allowing the service to be fully portable. So, the service is as easy to set up on a raspberry pi or a distributed Kubernetes
-cluster. We decided to use Docker over local hosting because it provides the most flexibilty for future maintainers.
+cluster. We decided to use Docker over local hosting because it provides the most flexibility for future maintainers.
 
 ### Allocation view - Deployment Diagram
 
 
+![triage deployment diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/2a51318b-55e4-4883-81c2-4863b58d6368)
 
-![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/2a51318b-55e4-4883-81c2-4863b58d6368)
+![notification deployment diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/notifdeploymentdiagram.jpg)
 
 # Question Set - 6 step review process
 
