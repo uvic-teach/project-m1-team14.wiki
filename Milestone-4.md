@@ -65,6 +65,24 @@ On the contrary, we rejected the idea of using a more complex framework instead 
 
 Y-statement: Flask was selected over a more complex framework for its simplicity and minimal overhead, ensuring that the development and maintenance of the triage microservice remain efficient and straightforward. This approach aligns with the need for a lightweight, agile solution that can be rapidly developed, easily updated, and smoothly integrated with other systems, without the additional complexities and potential performance trade-offs that might come with a more intricate framework. 
 
+
+### Notification Microservice
+The notificaiton microservice is written in Python. It uses a Flask web server to listen for and respond to requests.
+We chose Python because it's easy to write, read, and maintain. It also has a healthy ecosystem of libraries and information
+which makes the implementation easier. Flask was chosen as the web server because it's simple, efficient, and well-supported.
+It's easy to get the request data and craft a response. We felt it was more suitable than more complex options because the
+simplicity of Flask was all that was required for this task.
+
+For scheduling notifications, we used a Redis cache. Redis is an in-memory object store that is efficient for quick lookup
+of small amounts of data. It was chosen because requests only need to be stored temporarily, until the notification can be sent.
+So, it makes sense to store the data in memory rather than writing it to storage. There are also well-known Python libraries that
+integrate a work queue with Redis. We used these libraries to queue a function call that notifies the user when an appointment
+is available.
+
+The entire service is hosted in Docker containers. They provide a standardized sandbox that can be created on any computer,
+allowing the service to be fully portable. So, the service is as easy to set up on a raspberry pi or a distributed Kubernetes
+cluster. We decided to use Docker over local hosting because it provides the most flexibilty for future maintainers.
+
 ### Allocation view - Deployment Diagram
 
 
