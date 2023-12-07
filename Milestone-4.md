@@ -129,7 +129,7 @@ For the final sprint, we decided to add a new attribute to our response after th
 Our team has also decided to use GitHub Issues to help allocate tasks and keep documentation of who is doing what. For example, each team has a sprint issue where their respective team members can comment about their progress.
 | Name                 | V#         | Contribution                                                    |
 |----------------------|------------|-----------------------------------------------------------------|
-| Aman Palod           | V00968304  |  |
+| Aman Palod           | V00968304  | Documentation guide for triage microservice, question set review |
 | Brennan McMicking    | V00939944  | |
 | Payne Jones          | V00941757  | |
 | Andrew Hu            | V00966409  | Sprint 2 implementation for Triage MS, review of document, question set review|
