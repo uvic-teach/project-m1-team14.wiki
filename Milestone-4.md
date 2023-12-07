@@ -98,8 +98,10 @@ Notification Microservice deployment diagram
 # Question Set - 6 step review process
 
 ### 1. Establish purpose of review
+This set of questions aims to assess how useful the Architecture Package is for Maintainers and to verify if it contains sufficient information for them to fulfil their responsibilities.
 
 ### 2. Establish the subject of the review
+The subject of the review is our 
 
 ### 3. Build or adapt appropriate question sets
 
