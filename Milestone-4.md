@@ -190,13 +190,13 @@ N/A
 During the triage, the user begins by entering the details in the input form. Then the system checks if the input is valid, if not, then the system throws an error message and asks the user to re-enter the form with valid details/format. After the form is validated, the systems checks for the validity of the user through a validation token. If the user is valid, then the system returns the triage result and terminates the process. Otherwise, the system throws an invalid user error and terminates the process.
 
 #### Context Diagram
-TODO
+N/A
 
 #### Variability Guide
-TODO
+N/A
 
 #### Rationale
-TODO
+The implementation of stirng input validation and user authentication is driven by a commitment to privacy and security, aligning with the rigorous standards of the health industry. Ensuring accurate data entry and secure user sessions is critical in maintaining the integrity and confidentiality of the triage process. This approach not only enhances the system's reliability but is also important to generate user trust by safeguarding sensitive health information.
 
 ### Notification
 
