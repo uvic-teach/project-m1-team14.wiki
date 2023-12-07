@@ -105,11 +105,11 @@ The rationale to go with this implementation was to ensure that we would easily 
 ![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/487e5030-f270-43b7-9f08-2fad9fe32e81)
 
 #### Element Catalog
-main.py - This is the primary script that initiates and coordinates the function calls across the system.
-triage.py - Contains the handlers responsible for managing the triage process.
-requirements.txt - Lists all the necessary dependencies required for the smooth operation of the triage microservice.
-index.html - Provides the HTML structure for the user interface of the triage microservice.
-Microsoft Azure Devops - Serves as the cloud-based execution environment, hosting and running the triage microservice instances.
+* main.py - This is the primary script that initiates and coordinates the function calls across the system.
+* triage.py - Contains the handlers responsible for managing the triage process.
+* requirements.txt - Lists all the necessary dependencies required for the smooth operation of the triage microservice.
+* index.html - Provides the HTML structure for the user interface of the triage microservice.
+* Microsoft Azure Devops - Serves as the cloud-based execution environment, hosting and running the triage microservice instances.
 
 #### Context Diagram
 N/A
