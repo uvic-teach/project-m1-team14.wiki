@@ -89,9 +89,10 @@ cluster. We decided to use Docker over local hosting because it provides the mos
 
 ### Allocation view - Deployment Diagram
 
+Triage Microservice deployment diagram
+![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/3c9ee21c-b51b-4663-8e5c-1e5201f9dba3)
 
-![triage deployment diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/2a51318b-55e4-4883-81c2-4863b58d6368)
-
+Notification Microservice deployment diagram
 ![notification deployment diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/notifdeploymentdiagram.jpg)
 
 # Question Set - 6 step review process
