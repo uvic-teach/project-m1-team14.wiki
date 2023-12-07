@@ -235,31 +235,20 @@ The states for this diagram were decided based on the process the microservice t
 
 Everything below here should be re-workable to fit in the above sections
 
-Find detailed information about our system [here](https://github.com/uvic-teach/project-m1-team14/wiki/Milestone-1-%E2%80%90-Use-Case-Model)
 
-![use case diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/baa6c630-dadb-4f52-a379-0f2be918fa73)
-
-
-
-### Notification Microservice
 
 
 
 ## Variability Guide
-This is used to describe variability mechanisms that the system is using in the portion described in the view. It will also describe how the variability mechanisms may be used, like how and when (build time, deploy time, run time).
 
-Examples of variability include optional components (e.g., plug-ins, add-ons); configurable replication of components and connectors; selection among different implementations of an element or different vendors; parameterized values set in build flags, .properties files, .ini files, or other config files.
+
 
 ### Triage Microservice
 
 Depending on the demand and load, the triage microservice could be designed for configurable replication through Microsoft Azure's in-built scaling feature. This would allow scaling up the service during peak hours or scaling down during off-peak times, ensuring efficient resource usage. It gives the option to scale between 1-3 instances of the services on the current plan. 
 
-### Notification Microservice
 
-Since the service is implemented within Docker, it can be augmented using Kubernetes to automatically scale the number of instances based on demand. Options to do so include a private server, or a managed Kubernetes instance such AWS's EKS. Other variations include the choice of email server to send the notification emails, which can be configured at build time. Finally, the contents of the emails can be left as the default, or can be configured on a per-request basis at runtime. This allows the service to adapt to the demands and changing requirements of the medical system.
-
-## Rationale 
-Finally, describe the reasoning behind all significant design decisions within the scope of the view. Additionally, describe any significant alternative decisions that were rejected. Often this reasoning will include assumptions, constraints, results of analyses or experiments, and any requirements that were architecturally significant enough to affect the view.
+## Rationale
 
 ### Triage Microservice
 For our technology stack, we chose to go with a culmination of Python and Flask as they offer robust, lightweight backend processing for the constraints of our system. Flask offers simplicity and flexibility, making it suitable for rapidly developing and deploying a microservice like triage. 
@@ -271,26 +260,6 @@ On the contrary, we rejected the idea of using a more complex framework instead 
 Y-statement: Flask was selected over a more complex framework for its simplicity and minimal overhead, ensuring that the development and maintenance of the triage microservice remain efficient and straightforward. This approach aligns with the need for a lightweight, agile solution that can be rapidly developed, easily updated, and smoothly integrated with other systems, without the additional complexities and potential performance trade-offs that might come with a more intricate framework. 
 
 
-### Notification Microservice
-The notification microservice is written in Python. It uses a Flask web server to listen for and respond to requests.
-We chose Python because it's easy to write, read, and maintain. It also has a healthy ecosystem of libraries and information
-which makes the implementation easier. Flask was chosen as the web server because it's simple, efficient, and well-supported.
-It's easy to get the request data and craft a response. We felt it was more suitable than more complex options because the
-simplicity of Flask was all that was required for this task.
-
-For scheduling notifications, we used a Redis cache. Redis is an in-memory object store that is efficient for quick lookup
-of small amounts of data. It was chosen because requests only need to be stored temporarily, until the notification can be sent.
-So, it makes sense to store the data in memory rather than writing it to storage. There are also well-known Python libraries that
-integrate a work queue with Redis. We used these libraries to queue a function call that notifies the user when an appointment
-is available.
-
-The entire service is hosted in Docker containers. They provide a standardized sandbox that can be created on any computer,
-allowing the service to be fully portable. So, the service is as easy to set up on a raspberry pi or a distributed Kubernetes
-cluster. We decided to use Docker over local hosting because it provides the most flexibility for future maintainers.
-
-### Allocation view - Deployment Diagra
-
-Notification Microservice deployment diagram
 
 
 # Review Plan
@@ -369,6 +338,6 @@ Our team has also decided to use GitHub Issues to help allocate tasks and keep d
 |----------------------|------------|-----------------------------------------------------------------|
 | Aman Palod           | V00968304  | Documentation guide for triage microservice, question set review |
 | Brennan McMicking    | V00939944  | Sprint 2 implementation for Login/Register microservice, documentation, and 6-step process ideas |
-| Payne Jones          | V00941757  | |
+| Payne Jones          | V00941757  | Implementation of notif sprint 2, allocation and c&c views and documentation for notif, and question set help|
 | Andrew Hu            | V00966409  | Sprint 2 implementation for Triage MS, review of document, question set review|
 | Kyle Stang           | V00935810  | |
