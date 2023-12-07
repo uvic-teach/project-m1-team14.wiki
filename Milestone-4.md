@@ -120,7 +120,7 @@ For the final sprint, we decided to add a new attribute to our response after th
 
 **TO BE DONE BY PAYNE AND KYLE**
 
-## Notify Microservice
+## Login / Register Microservice
 
 **TO BE DONE BY BRENNAN**
 
