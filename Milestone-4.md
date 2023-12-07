@@ -133,11 +133,25 @@ The rationale to go with this implementation was to ensure that we would easily 
 
 #### Element Catalog
 
+Triage Microservice
+
+- Main microservice that deals with patient symptom triaging. It requires the validation method from the Login Microservice to validate user login information before returning a result
+
+Notification Microservice
+
+- Allows users to sign up for an automated email whenever a near by ER spot is open. It requires the validation method from the Login Microservice to validate user login information before sending an email. It also requires the triage results from the Triage Microservice to determine the correct diagonsis to include within the email
+
 #### Context Diagram
+
+N/A
 
 #### Variability Guide
 
+N/A
+
 #### Rationale
+
+N/A
 
 ### Login/Register
 
