@@ -139,7 +139,12 @@ Triage Microservice
 
 Notification Microservice
 
-- Allows users to sign up for an automated email whenever a near by ER spot is open. It requires the validation method from the Login Microservice to validate user login information before sending an email. It also requires the triage results from the Triage Microservice to determine the correct diagonsis to include within the email
+- Allows users to sign up for an automated email whenever a near by ER spot is open. It requires the validation method from the Login Microservice to validate user login information before sending an email. It also requires the triage results from the Triage Microservice to determine the correct diagnosis to include within the email
+
+Login / Register Microservice
+
+- Provides registration / login capabilities for users. It provides the validate credentials interface for our two other microservices which is used to a validate a user login token.
+
 
 #### Context Diagram
 
