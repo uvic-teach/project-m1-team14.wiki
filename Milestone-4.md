@@ -107,29 +107,35 @@ The subject of the review is the architecture package for our Mister ED web app 
 
 ### Questions
 
-1. 
-1.1 Q: Would troubleshooting steps be a worthwhile documentation piece to add in the future?
-1.2 Expected Answer: Yes
+1. Would troubleshooting steps be a worthwhile documentation piece to add in the future?
+    1. Expected Answer: Yes
 
-2. Q: Do we have adequate documentation for the system?
-   Expected Answer: Yes
+2. Do we have adequate documentation for the system?
+    1. Expected Answer: Yes
 
-3. Q: Is it clear what the contents of the each view is describing?
-   Expected Answer: Yes
+3. Is it clear what the contents of the each view is 
+    1. Expected Answer: Yes
 
-4. Q: Do you find any of these diagrams or views to be redundant or excessive?
-   Expected Answer: Yes
+4. Do you find any of these diagrams or views to be redundant or excessive?
+    1. Expected Answer: Yes
 
-5. Q: Suggest any additional tools or diagrams which could be included in the documentation package
-   Expected Answer: A diagram describing the connection of all of the microservices and which pieces interact with each other, showing boundaries of trust and runtime. For example, it should show what runs in AWS vs what runs in Azure, etc
+5. Suggest any additional tools or diagrams which could be included in the documentation package
+    1. Expected Answer: A diagram describing the connection of all of the microservices and which pieces interact with each other, showing boundaries of trust and runtime. For example, it should show what runs in AWS vs what runs in Azure, etc
 
-6. Q: Suggest any different decisions which could have been made during the architecture design stage.
-   Expected Answer: Run everything within the same virtual private cloud (like is possible in AWS) to increase service-to-service security.
+6. Suggest any different decisions which could have been made during the architecture design stage.
+    1. Expected Answer: Run everything within the same virtual private cloud (like is possible in AWS) to increase service-to-service security.
 
-7. Q: Please list any concerns around the decision to use a monorepo to host all code as opposed to a fragmented solution where each microservice has its own git repository.
+7. Please list any concerns around the decision to use a monorepo to host all code as opposed to a fragmented solution where each microservice has its own git repository.
+    1. Expected Answer: The monorepo solution is acceptable for the size and scope of the application.
 
-10. Q: Please identify the gaps, if any, between the current state of the Architecture Diagram and desired state so that the system is maintainable in its current condition. If there are no gaps, please identify areas of improvement.
-    Expected Answer: There are no gaps for the system to be maintainable as-is; however, it would be great if there were better instructions for troubleshooting.
+8. Please list any areas of concern in the variability guide.
+    1. Expected Answer: There are no areas of concern in the variability guide.
+
+9. Q: Please identify the gaps, if any, between the current state of the Architecture Diagram and desired state so that the system is maintainable in its current condition. If there are no gaps, please identify areas of improvement.
+    1. Expected Answer: There are no gaps for the system to be maintainable as-is; however, it would be great if there were better instructions for troubleshooting.
+
+10. Please provide any miscellaneous feedback you may have for the development team.
+    1. Expected Answer: N/A
 
 ### Details
 
