@@ -29,6 +29,10 @@ Finally, describe the reasoning behind all significant design decisions within t
 
 # Views
 
+## Use Case View
+
+![use case diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/baa6c630-dadb-4f52-a379-0f2be918fa73)
+
 ## Module Views
 
 ### Login/Register
