@@ -101,12 +101,12 @@ Notification Microservice deployment diagram
 This set of questions aims to assess how useful the Architecture Package is for Maintainers and to verify if it contains sufficient information for them to fulfil their responsibilities.
 
 ### 2. Establish the subject of the review
-The subject of the review is our 
+The subject of the review is the architecture package for our Mister ED web app which is a concoction of three microservices: Register/login, triage, and notification. 
 
 ### 3. Build or adapt appropriate question sets
 
 ### 4. Plan the details of the review
-
+ 
 ### 5. Perform the review
 
 ### 6. Analyze and summarize results
