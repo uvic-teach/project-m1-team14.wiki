@@ -125,17 +125,23 @@ Depending on the demand and load, the triage microservice could be designed for 
 
 #### Rationale
 The chosen file structure aims to promote simplicity and adherence to object-oriented principles. Microsoft Azure was selected as the hosting environment due to its ease of use, availability of free student credits, and its scalable nature. This scalability is crucial for adjusting service capacity in line with demand variations, ensuring both efficiency and cost-effectiveness.
+
 ### Notification
 
 #### Primary Presentation
+![notification deployment diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/notifdeploymentdiagram.jpg)
 
 #### Element Catalog
+The elements are the dockers containers which hold the flask server which connects to our mail service. The user's client device is also an element as it sends the request to the endpoint to send the notification.
 
 #### Context Diagram
+N/A
 
 #### Variability Guide
+N/A
 
 #### Rationale
+The notification microservice is written in Python. It uses a Flask web server to listen for and respond to requests. We chose Python because it's easy to write, read, and maintain. Flask was chosen as the web server because it's simple, efficient, and well-supported. For scheduling notifications, we used a Redis cache. Redis is an in-memory object store that is efficient for quick lookup of small amounts of data. It was chosen because requests only need to be stored temporarily, until the notification can be sent. So, it makes sense to store the data in memory rather than writing it to storage. There are also well-known Python libraries that integrate a work queue with Redis. The entire service is hosted in Docker containers. We decided to use Docker over local hosting because it provides the most flexibility for future maintainers.
 
 ## C&C Views
 
@@ -211,14 +217,19 @@ The implementation of string input validation and user authentication is driven 
 ### Notification
 
 #### Primary Presentation
+![notification state diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/notifstatediagram.png)
 
 #### Element Catalog
+This diagram represents the control flow of the notification microservice. The states shown are all possible states the microservice can be in. The states are request received, user verification request sent, user not verified, user verified and notification sent. The Request received state occurs when the service just receives the request, it is only used to acknowledge the request and move to the next state. The next state is where the request to the /verify endpoint of the login/register microservice occurs. If it returns 200 the user is verified and the notification is sent otherwise the notification is dropped because the user is not verified.
 
 #### Context Diagram
+N/A
 
 #### Variability Guide
+The only variability occurs in the response by the /validate endpoint and whether or not the notification is sent.
 
 #### Rationale
+The states for this diagram were decided based on the process the microservice takes to fulfill a request. More states could have been used to properly display the behaviour of the system but the current amount is adequate to be able to fully understand the microservice.
 
 ***
 
@@ -232,7 +243,7 @@ Find detailed information about our system [here](https://github.com/uvic-teach/
 
 ### Notification Microservice
 
-![notification state diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/notifstatediagram.png)
+
 
 ## Variability Guide
 This is used to describe variability mechanisms that the system is using in the portion described in the view. It will also describe how the variability mechanisms may be used, like how and when (build time, deploy time, run time).
@@ -280,7 +291,7 @@ cluster. We decided to use Docker over local hosting because it provides the mos
 ### Allocation view - Deployment Diagra
 
 Notification Microservice deployment diagram
-![notification deployment diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/notifdeploymentdiagram.jpg)
+
 
 # Review Plan
 
@@ -346,7 +357,7 @@ For the final sprint, we decided to add a new attribute to our response after th
 
 ## Notify Microservice
 
-**TO BE DONE BY PAYNE AND KYLE**
+For the final sprint our goal was to use results from the triage microservice to customize the email sent to the user. This ‘email_body’ element provided in the response from the triage microservice was only available on mandatory ER visits so we still needed the regular email from earlier. The ‘email_body’ element was stored as a cookie within the browser and sent to the notification microservice when an email is requested. If the ‘email_body’ element is not empty the body of the email sent to the user will be replaced with it. 
 
 ## Login / Register Microservice
 
