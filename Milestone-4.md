@@ -194,17 +194,6 @@ Find detailed information about our system [here](https://github.com/uvic-teach/
 
 ![notification state diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/notifstatediagram.png)
 
-
-
-### Triage Microservice
-
-![triage context diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/59db5273-5c0e-47db-86e8-fcaf69dcb988)
-
-### Notification Microservice
-
-image
-
-
 ## Variability Guide
 This is used to describe variability mechanisms that the system is using in the portion described in the view. It will also describe how the variability mechanisms may be used, like how and when (build time, deploy time, run time).
 
