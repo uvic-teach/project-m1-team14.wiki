@@ -32,7 +32,7 @@ Finally, describe the reasoning behind all significant design decisions within t
 ### Login/Register
 #### Primary Presentation
 
-<diagram>
+![galactis module view](https://github.com/uvic-teach/project-m1-team14/blob/main/images/galactis-module-view.png)
 
 #### Element Catalog
 The diagram above shows a low-detail representation of the Login/Register microservice and how other applications can interact with it in a meaningful way. Users can interact with the login and registration system using the frontend and other microservices can interact with the validate service by authenticating with an API key.
@@ -91,7 +91,7 @@ The rationale to go with this implementation was to ensure that we would easily 
 ## Allocation Views
 ### Login/Register
 #### Primary Presentation
-<diagram>
+![galactis allocation view](https://github.com/uvic-teach/project-m1-team14/blob/main/images/galactis-allocation-view.png)
 
 #### Element Catalog
 The diagram above shows a medium-detail representation of the Login/Register microservice and how other applications can interact with it in a meaningful way. The Register module reads and writes to the Members table and Token table. The Login module reads from the Members table and writes to the Token table. The Validate module reads from the Token table.
@@ -174,7 +174,7 @@ N/A
 ### Login/Register
 
 #### Primary Presentation
-<diagram>
+![galactis c&c diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/galactis-c-and-c-view.png)
 
 #### Element Catalog
 The diagram above shows a high-detail representation of the Login/Register microservice and how other applications can interact with it in a meaningful way. The Register Module receives calls to its API Gateway endpoint and makes read/write calls to the DynamoDB Member and Token tables.
