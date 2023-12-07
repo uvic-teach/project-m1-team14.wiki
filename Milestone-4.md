@@ -72,6 +72,8 @@ N/A
 
 #### Rationale
 
+The rationale to go with this implementation was to ensure that we would easily swap out our Triaging Microservice with another version, by simply implementing our required interfaces. 
+
 ### Notification
 
 #### Primary Presentation
