@@ -267,10 +267,7 @@ The entire service is hosted in Docker containers. They provide a standardized s
 allowing the service to be fully portable. So, the service is as easy to set up on a raspberry pi or a distributed Kubernetes
 cluster. We decided to use Docker over local hosting because it provides the most flexibility for future maintainers.
 
-### Allocation view - Deployment Diagram
-
-Triage Microservice deployment diagram
-![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/3c9ee21c-b51b-4663-8e5c-1e5201f9dba3)
+### Allocation view - Deployment Diagra
 
 Notification Microservice deployment diagram
 ![notification deployment diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/notifdeploymentdiagram.jpg)
