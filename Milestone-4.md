@@ -102,16 +102,23 @@ The rationale to go with this implementation was to ensure that we would easily 
 ### Triage
 
 #### Primary Presentation
-![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/50c06c01-f583-4c70-b43d-e84455b928be)
+![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/487e5030-f270-43b7-9f08-2fad9fe32e81)
 
 #### Element Catalog
+main.py - This is the primary script that initiates and coordinates the function calls across the system.
+triage.py - Contains the handlers responsible for managing the triage process.
+requirements.txt - Lists all the necessary dependencies required for the smooth operation of the triage microservice.
+index.html - Provides the HTML structure for the user interface of the triage microservice.
+Microsoft Azure Devops - Serves as the cloud-based execution environment, hosting and running the triage microservice instances.
 
 #### Context Diagram
+N/A
 
 #### Variability Guide
+Depending on the demand and load, the triage microservice could be designed for configurable replication through Microsoft Azure's in-built scaling feature. This would allow scaling up the service during peak hours or scaling down during off-peak times, ensuring efficient resource usage. It gives the option to scale between 1-3 instances of the services on the current plan.
 
 #### Rationale
-
+The chosen file structure aims to promote simplicity and adherence to object-oriented principles. Microsoft Azure was selected as the hosting environment due to its ease of use, availability of free student credits, and its scalable nature. This scalability is crucial for adjusting service capacity in line with demand variations, ensuring both efficiency and cost-effectiveness.
 ### Notification
 
 #### Primary Presentation
