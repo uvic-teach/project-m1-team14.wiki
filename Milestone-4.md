@@ -6,34 +6,171 @@ to do:
 
 # Documentation Package
 
-### How View is Documented
+## How View is Documented
 The views are all documented using the following five categories.
 
-## Primary Presentation
+### Primary Presentation
 This is the representation of the view, usually a diagram. It shows software elements and relations between them.
+
+### Element Catalog
+This contains information about every element in the view as shown in Primary Presentation section. The additional information about each element includes Elements and their Properties, Relations and their Properties, Element Interfaces, and Element Behaviour. It may also include interface specifications and behaviour diagrams like sequence diagrams.
+
+### Context Diagram
+This section contains a context diagram that shows the scope of the part of the system represented by this view. Typically, this diagram will show the scope of the view as a box surrounded by other boxes representing external entities. Lines are used to show the relations between the view's part of the system and the external entities.
+
+### Variability Guide
+This is used to describe variability mechanisms that the system is using in the portion described in the view. It will also describe how the variability mechanisms may be used, like how and when (build time, deploy time, run time).
+
+Examples of variability include optional components (e.g., plug-ins, add-ons); configurable replication of components and connectors; selection among different implementations of an element or different vendors; parameterized values set in build flags, .properties files, .ini files, or other config files.
+
+
+### Rationale
+Finally, describe the reasoning behind all significant design decisions within the scope of the view. Additionally, describe any significant alternative decisions that were rejected. Often this reasoning will include assumptions, constraints, results of analyses or experiments, and any requirements that were architecturally significant enough to affect the view.
+
+# Views
+
+## Module Views
+
+### Login/Register
+
+#### Primary Presentation
+
+#### Element Catalog
+
+#### Context Diagram
+
+#### Variability Guide
+
+#### Rationale
+
+### Triage
+
+#### Primary Presentation
+
+#### Element Catalog
+
+#### Context Diagram
+
+#### Variability Guide
+
+#### Rationale
+
+### Notification
+
+#### Primary Presentation
+
+#### Element Catalog
+
+#### Context Diagram
+
+#### Variability Guide
+
+#### Rationale
+
+## Allocation Views
+### Login/Register
+
+#### Primary Presentation
+
+#### Element Catalog
+
+#### Context Diagram
+
+#### Variability Guide
+
+#### Rationale
+
+### Triage
+
+#### Primary Presentation
+
+#### Element Catalog
+
+#### Context Diagram
+
+#### Variability Guide
+
+#### Rationale
+
+### Notification
+
+#### Primary Presentation
+
+#### Element Catalog
+
+#### Context Diagram
+
+#### Variability Guide
+
+#### Rationale
+
+## C&C Views
+
+### Component Connector Diagram
+
+#### Primary Presentation
+![component connector diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/00c69cb2-309d-4add-b663-2c8055418dd2)
+
+#### Element Catalog
+
+#### Context Diagram
+
+#### Variability Guide
+
+#### Rationale
+
+### Login/Register
+
+#### Primary Presentation
+
+#### Element Catalog
+
+#### Context Diagram
+
+#### Variability Guide
+
+#### Rationale
+
+### Triage
+
+#### Primary Presentation
+![triage state diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/b88fa77c-092f-47da-9330-20cba6990190)
+
+#### Element Catalog
+During the triage, the user begins by entering the details in the input form. Then the system checks if the input is valid, if not, then the system throws an error message and asks the user to re-enter the form with valid details/format. After the form is validated, the systems checks for the validity of the user through a validation token. If the user is valid, then the system returns the triage result and terminates the process. Otherwise, the system throws an invalid user error and terminates the process.
+
+#### Context Diagram
+TODO
+
+#### Variability Guide
+TODO
+
+#### Rationale
+TODO
+
+### Notification
+
+#### Primary Presentation
+
+#### Element Catalog
+
+#### Context Diagram
+
+#### Variability Guide
+
+#### Rationale
 
 Find detailed information about our system [here](https://github.com/uvic-teach/project-m1-team14/wiki/Milestone-1-%E2%80%90-Use-Case-Model)
 
 ![use case diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/baa6c630-dadb-4f52-a379-0f2be918fa73)
 
-![component connector diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/00c69cb2-309d-4add-b663-2c8055418dd2)
 
-
-## Element Catalog
-This contains information about every element in the view as shown in Primary Presentation section. The additional information about each element includes Elements and their Properties, Relations and their Properties, Element Interfaces, and Element Behaviour. It may also include interface specifications and behaviour diagrams like sequence diagrams.
-
-### Triage Microservice
-
-![triage state diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/b88fa77c-092f-47da-9330-20cba6990190)
-
-During the triage, the user begins by entering the details in the input form. Then the system checks if the input is valid, if not, then the system throws an error message and asks the user to re-enter the form with valid details/format. After the form is validated, the systems checks for the validity of the user through a validation token. If the user is valid, then the system returns the triage result and terminates the process. Otherwise, the system throws an invalid user error and terminates the process.
 
 ### Notification Microservice
 
 ![notification state diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/notifstatediagram.png)
 
-## Context Diagram 
-This section contains a context diagram that shows the scope of the part of the system represented by this view. Typically, this diagram will show the scope of the view as a box surrounded by other boxes representing external entities. Lines are used to show the relations between the view's part of the system and the external entities.
+
 
 ### Triage Microservice
 
