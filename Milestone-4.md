@@ -107,8 +107,9 @@ The subject of the review is the architecture package for our Mister ED web app 
 
 ### Questions
 
-1. Q: Would troubleshooting steps be a worthwhile documentation piece to add in the future?
-   Expected Answer: Yes
+1. 
+1.1 Q: Would troubleshooting steps be a worthwhile documentation piece to add in the future?
+1.2 Expected Answer: Yes
 
 2. Q: Do we have adequate documentation for the system?
    Expected Answer: Yes
