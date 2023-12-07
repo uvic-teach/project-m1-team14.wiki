@@ -46,6 +46,7 @@ Finally, describe the reasoning behind all significant design decisions within t
 ### Triage 
 
 #### Primary Presentation (Component Connector)
+![Triage Module](https://github.com/uvic-teach/project-m1-team14/assets/73180294/59db5273-5c0e-47db-86e8-fcaf69dcb988)
 
 #### Element Catalog
 
