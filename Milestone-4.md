@@ -95,22 +95,31 @@ Triage Microservice deployment diagram
 Notification Microservice deployment diagram
 ![notification deployment diagram](https://github.com/uvic-teach/project-m1-team14/blob/main/images/notifdeploymentdiagram.jpg)
 
-# Question Set - 6 step review process
+# Review Plan
 
-### 1. Establish purpose of review
-This set of questions aims to assess how useful the Architecture Package is for Maintainers and to verify if it contains sufficient information for them to fulfil their responsibilities.
+## Verifying the Completeness of the Architecture Package
 
-### 2. Establish the subject of the review
-The subject of the review is the architecture package for our Mister ED web app which is a concoction of three microservices: Register/login, triage, and notification. 
+### Purpose
+This set of questions aims to assess how useful the Architecture Package is for Maintainers and to verify if it contains sufficient information for them to fulfill their responsibilities.
 
-### 3. Build or adapt appropriate question sets
+### Subject
+The subject of the review is the architecture package for our Mister ED web app which is a concoction of three microservices: Register/login, triage, and notification. Stakeholders will be the potential future maintainers of the project.
 
-### 4. Plan the details of the review
+### Questions
+
+...
+
+### Details
+
+The review will be carried out by providing the reviewers first with the set of questions we have prepared for them, allowing them to read them over completely. After they have comprehended the questions, we will provide them with a demo of the application. After they have seen a demonstration of the application, they will review the Architecture Package for completeness.
  
-
 ### 5. Perform the review
 
+TODO
+
 ### 6. Analyze and summarize results
+
+TODO
 
 # Sprint 2 Implementation
 
@@ -126,14 +135,14 @@ For the final sprint, we decided to add a new attribute to our response after th
 
 ## Login / Register Microservice
 
-**TO BE DONE BY BRENNAN**
+For the final sprint, the login/register microservice was updated to require new accounts' username to be in email format. This allows us to have some way to contact account holders in the event of an error. If there was a next sprint, the next big feature would be to allow users to reset their password in case they have forgotten it.
 
 # Contribution
 Our team has also decided to use GitHub Issues to help allocate tasks and keep documentation of who is doing what. For example, each team has a sprint issue where their respective team members can comment about their progress.
 | Name                 | V#         | Contribution                                                    |
 |----------------------|------------|-----------------------------------------------------------------|
 | Aman Palod           | V00968304  | Documentation guide for triage microservice, question set review |
-| Brennan McMicking    | V00939944  | |
+| Brennan McMicking    | V00939944  | Sprint 2 implementation for Login/Register microservice, documentation, and 6-step process ideas |
 | Payne Jones          | V00941757  | |
 | Andrew Hu            | V00966409  | Sprint 2 implementation for Triage MS, review of document, question set review|
 | Kyle Stang           | V00935810  | |
