@@ -43,11 +43,23 @@ Finally, describe the reasoning behind all significant design decisions within t
 
 #### Rationale
 
-### Triage
+### Triage 
 
-#### Primary Presentation
+#### Primary Presentation (Component Connector)
 
 #### Element Catalog
+
+Triage Microservice
+- The main component that implements the basic symptom triaging based on user input
+
+TriageResult
+- An interface that requires a function to preform the triage and return a result
+
+Input Validation
+- Another interface that requires a function to validate form input ensuring all keys are present
+
+UserLogin validation
+- An interface that requires a function to validate the user login session. It must take a token from the user input and then validate it against the login / register Microservice's validate function
 
 #### Context Diagram
 
