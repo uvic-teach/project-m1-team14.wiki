@@ -108,6 +108,21 @@ cluster. We decided to use Docker over local hosting because it provides the mos
 
 ### 6. Analyze and summarize results
 
+# Documentation Package
+
+## Triage Microservice
+
+For the final sprint, we decided to add a new attribute to our response after the user submits a form. The new attribute is an "email body" which is used by the Notify Microservice to provide the user a more detailed email about why they need to visit the ER. When the Triage MS returns a response, the Notify Microservice is able to retrieve the email body attribute and send it to the patient's selected email whenever an ER spot is open. This email body attribute is only returned when the user is required to visit the ER, either for further triage or treatment.
+
+![Email Demo](https://github.com/uvic-teach/project-m1-team14/blob/main/images/triaging/triage_notify_emailbody.png)
+
+## Notify Microservice
+
+**TO BE DONE BY PAYNE AND KYLE**
+
+## Notify Microservice
+
+**TO BE DONE BY BRENNAN*
 
 # Contribution
 Our team has also decided to use GitHub Issues to help allocate tasks and keep documentation of who is doing what. For example, each team has a sprint issue where their respective team members can comment about their progress.
