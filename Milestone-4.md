@@ -160,6 +160,10 @@ TODO
 
 #### Rationale
 
+***
+
+Everything below here should be re-workable to fit in the above sections
+
 Find detailed information about our system [here](https://github.com/uvic-teach/project-m1-team14/wiki/Milestone-1-%E2%80%90-Use-Case-Model)
 
 ![use case diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/baa6c630-dadb-4f52-a379-0f2be918fa73)
