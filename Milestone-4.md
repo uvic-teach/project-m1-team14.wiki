@@ -102,6 +102,7 @@ The rationale to go with this implementation was to ensure that we would easily 
 ### Triage
 
 #### Primary Presentation
+![image](https://github.com/uvic-teach/project-m1-team14/assets/73180294/50c06c01-f583-4c70-b43d-e84455b928be)
 
 #### Element Catalog
 
