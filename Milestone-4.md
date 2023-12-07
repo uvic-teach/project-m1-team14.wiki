@@ -1,9 +1,3 @@
-to do:
- * build documentation package
- * plan the review question set (to be done with another group on 28th)
- * finish the implementation of the system
- * summary
-
 # Documentation Package
 
 ## How View is Documented
@@ -46,7 +40,7 @@ The diagram above shows a low-detail representation of the Login/Register micros
 #### Context Diagram
 N/A
 
-#### Variablity Guide
+#### Variability Guide
 The login/register microservice is defined as Infrastructure as Code written in the AWS CDK.
 
 #### Rationale
@@ -200,7 +194,10 @@ The API Gateway/Lambda/DynamoDB pattern is a well-established horizontally scale
 ![triage state diagram](https://github.com/uvic-teach/project-m1-team14/assets/73180294/b88fa77c-092f-47da-9330-20cba6990190)
 
 #### Element Catalog
-During the triage, the user begins by entering the details in the input form. Then the system checks if the input is valid, if not, then the system throws an error message and asks the user to re-enter the form with valid details/format. After the form is validated, the systems checks for the validity of the user through a validation token. If the user is valid, then the system returns the triage result and terminates the process. Otherwise, the system throws an invalid user error and terminates the process.
+* During the triage, the user begins by entering the details in the input form. 
+* Then the system checks if the input is valid, if not, then the system throws an error message and asks the user to re-enter the form with valid details/format. 
+* After the form is validated, the systems checks for the validity of the user through a validation token. If the user is valid, then the system returns the triage result and terminates the process. 
+* Otherwise, the system throws an invalid user error and terminates the process.
 
 #### Context Diagram
 N/A
@@ -209,7 +206,7 @@ N/A
 N/A
 
 #### Rationale
-The implementation of stirng input validation and user authentication is driven by a commitment to privacy and security, aligning with the rigorous standards of the health industry. Ensuring accurate data entry and secure user sessions is critical in maintaining the integrity and confidentiality of the triage process. This approach not only enhances the system's reliability but is also important to generate user trust by safeguarding sensitive health information.
+The implementation of string input validation and user authentication is driven by a commitment to privacy and security, aligning with the rigorous standards of the health industry. Ensuring accurate data entry and secure user sessions is critical in maintaining the integrity and confidentiality of the triage process. This approach not only enhances the system's reliability but is also important to generate user trust by safeguarding sensitive health information.
 
 ### Notification
 
