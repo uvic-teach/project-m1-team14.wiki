@@ -36,17 +36,21 @@ Finally, describe the reasoning behind all significant design decisions within t
 ## Module Views
 
 ### Login/Register
-
 #### Primary Presentation
 
+<diagram>
+
 #### Element Catalog
+The diagram above shows a low-detail representation of the Login/Register microservice and how other applications can interact with it in a meaningful way. Users can interact with the login and registration system using the frontend and other microservices can interact with the validate service by authenticating with an API key.
 
 #### Context Diagram
+N/A
 
-#### Variability Guide
+#### Variablity Guide
+The login/register microservice is defined as Infrastructure as Code written in the AWS CDK.
 
 #### Rationale
-
+This architecture allows the login/register microservice to be changed in place without updating the frontend or other microservices.
 ### Triage 
 
 #### Primary Presentation (Component Connector)
@@ -92,16 +96,20 @@ The rationale to go with this implementation was to ensure that we would easily 
 
 ## Allocation Views
 ### Login/Register
-
 #### Primary Presentation
+<diagram>
 
 #### Element Catalog
+The diagram above shows a medium-detail representation of the Login/Register microservice and how other applications can interact with it in a meaningful way. The Register module reads and writes to the Members table and Token table. The Login module reads from the Members table and writes to the Token table. The Validate module reads from the Token table.
 
 #### Context Diagram
+N/A
 
 #### Variability Guide
+The login/register/validate modules are defined using AWS CDK constructs.
 
 #### Rationale
+This two-table setup allows for the microservice to manage two separate states: account information state and active session state. 
 
 ### Triage
 
@@ -172,14 +180,19 @@ N/A
 ### Login/Register
 
 #### Primary Presentation
+<diagram>
 
 #### Element Catalog
+The diagram above shows a high-detail representation of the Login/Register microservice and how other applications can interact with it in a meaningful way. The Register Module receives calls to its API Gateway endpoint and makes read/write calls to the DynamoDB Member and Token tables.
 
 #### Context Diagram
+N/A
 
 #### Variability Guide
+The login/register/validate modules are defined using L2, L3, and L4 AWS CDK constructs. This allows them to be deployed automatically using the AWS CDK CLI. The configuration of the Lambda functions is controlled using environement variables defined in the CDK implementation.
 
 #### Rationale
+The API Gateway/Lambda/DynamoDB pattern is a well-established horizontally scaleable pattern which allows for flexibly usage. When the system load is high, AWS automatically horizontally scales your application to handle the volume. When the system load is low, AWS automatically spins down any instances of your code to save resources.
 
 ### Triage
 
