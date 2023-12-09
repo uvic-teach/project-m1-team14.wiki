@@ -80,13 +80,33 @@ The rationale to go with this implementation was to ensure that we would easily 
 
 #### Primary Presentation
 
+![Notification Module](https://github.com/uvic-teach/project-m1-team14/blob/main/images/notification-c-and-c.png)
+
 #### Element Catalog
+
+Notification Microservice
+- The principal component for this feature, which handles the core functionality of scheduling and sending notifications
+
+UserLogin Validation
+- The userlogin interface is implemented by the registration microservice and validates the username and session token of a request. The notification microservice uses it's API to validate requests before scheduling a notification.
+
+Register Interface
+- The register interface is implemented by the notification microservice. Other services can use it's API, along with valid credentials, to schedule a notification when an ER spot becomes available.
 
 #### Context Diagram
 
+N/A
+
 #### Variability Guide
 
+The register API has an optional parameter that allows a custom message to be sent with a notification. This can be used to specify the appointment details. If not included, a generic message is sent instead.
+
 #### Rationale
+
+The rationale for this implementation was to allow for simple modification
+and upgrades to the notification service as long as the API stays the same.
+It also makes it easy to scale up the service during excess demand and scale
+down during lower usage.
 
 ## Allocation Views
 ### Login/Register
