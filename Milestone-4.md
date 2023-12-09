@@ -337,4 +337,4 @@ Our team has also decided to use GitHub Issues to help allocate tasks and keep d
 | Brennan McMicking    | V00939944  | Sprint 2 implementation for Login/Register microservice, documentation, and 6-step process ideas |
 | Payne Jones          | V00941757  | Implementation of notif sprint 2, allocation and c&c views and documentation for notif, and question set help|
 | Andrew Hu            | V00966409  | Sprint 2 implementation for Triage MS, review of document, question set review|
-| Kyle Stang           | V00935810  | |
+| Kyle Stang           | V00935810  | Diagrams and documentation for notification microservice. Bug fixes and deployment of sprint 2 |
