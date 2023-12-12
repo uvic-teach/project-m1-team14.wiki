@@ -255,10 +255,6 @@ The only variability occurs in the response by the /validate endpoint and whethe
 #### Rationale
 The states for this diagram were decided based on the process the microservice takes to fulfill a request. More states could have been used to properly display the behaviour of the system but the current amount is adequate to be able to fully understand the microservice.
 
-***
-
-Everything below here should be re-workable to fit in the above sections
-
 # Review Plan
 
 ## Verifying the Completeness of the Architecture Package
@@ -307,11 +303,45 @@ The review will be carried out by providing the reviewers first with the set of 
  
 ### 5. Perform the review
 
-TODO
+Review done by Group 13
+
+1. Would troubleshooting steps be a worthwhile documentation piece to add in the future?
+    1. Yes, having troubleshooting available is always useful in case a user doesn't understand how a feature works or is having trouble accomplishing something
+
+2. Do we have adequate documentation for the system?
+    1. Yes, the system is extensively documented including all expected diagrams
+
+3. Is it clear what the contents of the each view is
+    1. Yes they are all clear
+
+4. Do you find any of these diagrams or views to be redundant or excessive?
+    1. For simple use cases such as login, extensive diagramming is not useful and a simple textual description of implementation choices would be more than enough.
+
+5. Suggest any additional tools or diagrams which could be included in the documentation package
+    1. Having an overall module view would be useful to see how all components interact with each other in a broader context. As well, having larger deployment diagrams would help to see at a glance where everything is running
+
+6. Suggest any different decisions which could have been made during the architecture design stage.
+    1. For a simple app like this, a microservice architecture is clunky and unnecessary.
+
+7. Please list any concerns around the decision to use a monorepo to host all code as opposed to a fragmented solution where each microservice has its own git repository.
+    1. A monorepo is a totally fine solution for a small to medium-sized project such as this one. A fragmented solution would make sense if the intention were to integrate more with other preexisting microservices which are not controlled by your organization.
+
+8. Please list any areas of concern in the variability guide.
+    1. I didn't find any problems.
+
+9. Please identify the gaps, if any, between the current state of the Architecture Diagram and desired state so that the system is maintainable in its current condition. If there are no gaps, please identify areas of improvement.
+    1. It is good as is. (did you mean Architecture Document?)
+
+10. Please provide any miscellaneous feedback you may have for the development team.
+    1. Good job!
 
 ### 6. Analyze and summarize results
 
-TODO
+1. Troubleshooting and general help documentation would be needed if development were to continue.
+2. Simpler parts of the system were given large diagrams and presence within the documentation when rationale of design choices is more than capable of explaining them fully.
+3. The general system documentation and diagramming is not enough to allow for understanding of the general inner workings of the system as well as deployment structure.
+4. The current amount of documentation and diagramming allows for the system to be maintainable for future maintainers.
+5. If this project were to be redone or if it was a real project to be released not just a prototype current architecture design choices might need reevaluation.
 
 # Sprint 2 Implementation
 
@@ -335,6 +365,6 @@ Our team has also decided to use GitHub Issues to help allocate tasks and keep d
 |----------------------|------------|-----------------------------------------------------------------|
 | Aman Palod           | V00968304  | Documentation guide for triage microservice, question set review |
 | Brennan McMicking    | V00939944  | Sprint 2 implementation for Login/Register microservice, documentation, and 6-step process ideas |
-| Payne Jones          | V00941757  | Implementation of notif sprint 2, allocation and c&c views and documentation for notif, and question set help|
+| Payne Jones          | V00941757  | Implementation of notif sprint 2, allocation and c&c views and documentation for notif, review results summarization and question set help|
 | Andrew Hu            | V00966409  | Sprint 2 implementation for Triage MS, review of document, question set review|
 | Kyle Stang           | V00935810  | Diagrams and documentation for notification microservice. Bug fixes and deployment of sprint 2 |
